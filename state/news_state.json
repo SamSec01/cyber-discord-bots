@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-11-30T10:16:09Z"
+  "last_run": "2026-11-30T23:29:06Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -267,8 +267,10 @@
   "news:https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html": "2026-11-02T13:35:46Z",
   "news:https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html": "2026-11-01T10:04:04Z",
   "news:https://thehackernews.com/2026/11/critical-pre-auth-mongodb-flaw-cve-2026.html": "2026-11-12T10:24:48Z",
+  "news:https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html": "2026-11-30T23:28:58Z",
   "news:https://thehackernews.com/2026/11/critical-rails-flaw-lets-attackers.html": "2026-11-04T13:35:19Z",
   "news:https://thehackernews.com/2026/11/critical-red-hat-quay-flaw-lets.html": "2026-11-12T16:46:46Z",
+  "news:https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html": "2026-11-30T23:28:49Z",
   "news:https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html": "2026-11-20T21:22:16Z",
   "news:https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html": "2026-11-11T17:43:29Z",
   "news:https://thehackernews.com/2026/11/darkblinders-compromises-israeli-target.html": "2026-11-02T15:42:10Z",
@@ -405,6 +407,7 @@
   "news:https://thehackernews.com/2026/11/the-4-elements-of-exposure.html": "2026-11-03T13:56:39Z",
   "news:https://thehackernews.com/2026/11/the-flood-is-coming-and-pipes-were.html": "2026-11-06T11:39:49Z",
   "news:https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html": "2026-11-21T17:40:11Z",
+  "news:https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html": "2026-11-30T23:28:55Z",
   "news:https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html": "2026-11-28T05:05:54Z",
   "news:https://thehackernews.com/2026/11/threatsday-59-linux-kernel-bugs-falcon.html": "2026-11-12T18:37:21Z",
   "news:https://thehackernews.com/2026/11/threatsday-apache-ofbiz-rce-dreamhost.html": "2026-11-05T15:42:58Z",
@@ -544,6 +547,7 @@
   "news:https://therecord.media/russia-hackers-espionage-romania-kazakhstan": "2026-11-10T13:56:21Z",
   "news:https://therecord.media/russia-hackers-smartphone-cyberattacks": "2026-11-05T17:44:34Z",
   "news:https://therecord.media/russia-linked-cyber-spies-target-ukraine-war-support": "2026-11-03T13:56:46Z",
+  "news:https://therecord.media/russia-post-cyberattack-sentencing": "2026-11-30T23:29:04Z",
   "news:https://therecord.media/russian-home-goods-chain-faces-disruptions": "2026-10-30T12:03:42Z",
   "news:https://therecord.media/russian-social-media-giant-vk-faces-disruptions-drone-strike-data-center": "2026-10-19T16:19:09Z",
   "news:https://therecord.media/sap-germany-cyberattack-github": "2026-11-28T21:49:01Z",
@@ -652,6 +656,7 @@
   "news:https://www.bleepingcomputer.com/news/security/ahold-delhaize-cyberattack-affects-services-across-us-and-europe/": "2026-10-20T11:54:57Z",
   "news:https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/": "2026-11-24T11:09:51Z",
   "news:https://www.bleepingcomputer.com/news/security/ai-coding-agents-hijacked-using-agentsmd-file-in-downloads-folder/": "2026-10-25T15:51:47Z",
+  "news:https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/": "2026-11-30T23:29:00Z",
   "news:https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/": "2026-11-18T01:44:11Z",
   "news:https://www.bleepingcomputer.com/news/security/alpine-linux-rebuilds-gitlab-after-attempted-rce-attack/": "2026-11-01T15:23:38Z",
   "news:https://www.bleepingcomputer.com/news/security/amazon-says-php2shell-exploitation-began-4-days-before-patches/": "2026-10-22T13:12:07Z",
@@ -707,6 +712,7 @@
   "news:https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/": "2026-11-19T00:33:51Z",
   "news:https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/": "2026-11-20T04:29:35Z",
   "news:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": "2026-11-29T11:06:04Z",
+  "news:https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/": "2026-11-30T23:28:51Z",
   "news:https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/": "2026-11-18T01:44:15Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-blockstrap-flaw-lets-hackers-run-code-on-magento-servers/": "2026-10-16T21:24:24Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-http2shell-brotli-vulnerability-triggers-emergency-patches/": "2026-10-26T17:06:25Z",
@@ -801,6 +807,7 @@
   "news:https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/": "2026-11-26T23:56:53Z",
   "news:https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/": "2026-11-18T18:14:39Z",
   "news:https://www.bleepingcomputer.com/news/security/inside-the-underground-market-for-know-your-client-services/": "2026-10-19T14:05:38Z",
+  "news:https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": "2026-11-30T23:29:02Z",
   "news:https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/": "2026-11-08T15:57:10Z",
   "news:https://www.bleepingcomputer.com/news/security/is-ai-pentesting-as-good-as-a-human-pentester/": "2026-10-16T21:24:22Z",
   "news:https://www.bleepingcomputer.com/news/security/ivanti-patches-two-more-connect-secure-zero-days-chained-in-attacks/": "2026-11-02T10:27:21Z",
@@ -1385,6 +1392,7 @@
   "news:https://www.securityweek.com/polymarket-returns-3-9-million-to-traders-as-debugbear-cites-dns-hijack/": "2026-11-02T10:27:18Z",
   "news:https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/": "2026-11-22T17:55:39Z",
   "news:https://www.securityweek.com/proofpoint-inks-6-3-billion-all-cash-deal-to-acquire-varonis/": "2026-10-16T21:24:22Z",
+  "news:https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/": "2026-11-30T23:28:53Z",
   "news:https://www.securityweek.com/quest-diagnostics-reports-cyber-breach-affecting-certain-patient-records/": "2026-10-23T08:58:43Z",
   "news:https://www.securityweek.com/rank-math-pro-wordpress-plugin-compromised-in-supply-chain-attack/": "2026-10-19T15:55:39Z",
   "news:https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks/": "2026-11-16T18:58:39Z",
