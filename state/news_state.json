@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-11-30T23:29:06Z"
+  "last_run": "2026-12-01T11:59:58Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -279,6 +279,7 @@
   "news:https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html": "2026-11-26T15:29:49Z",
   "news:https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html": "2026-11-20T21:22:09Z",
   "news:https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html": "2026-11-27T15:40:42Z",
+  "news:https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html": "2026-12-01T11:59:45Z",
   "news:https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html": "2026-11-19T17:28:08Z",
   "news:https://thehackernews.com/2026/11/emudhra-revokes-8-more-cas-it.html": "2026-11-11T12:44:39Z",
   "news:https://thehackernews.com/2026/11/everything-is-web-application-including.html": "2026-11-20T13:26:01Z",
@@ -301,6 +302,7 @@
   "news:https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html": "2026-11-25T14:41:43Z",
   "news:https://thehackernews.com/2026/11/google-warns-llmjacking-attacks-are.html": "2026-11-03T16:38:03Z",
   "news:https://thehackernews.com/2026/11/government-linux-servers-targeted-with.html": "2026-11-02T12:13:56Z",
+  "news:https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html": "2026-12-01T11:59:50Z",
   "news:https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html": "2026-11-26T05:13:45Z",
   "news:https://thehackernews.com/2026/11/hackers-compromise-etherspheres-bee-js.html": "2026-11-09T19:21:26Z",
   "news:https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html": "2026-11-27T15:40:39Z",
@@ -354,6 +356,7 @@
   "news:https://thehackernews.com/2026/11/new-signdrop-zero-day-exploit-turns.html": "2026-11-12T18:37:19Z",
   "news:https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html": "2026-11-21T10:20:21Z",
   "news:https://thehackernews.com/2026/11/new-volta-infostealer-uses-claude.html": "2026-11-02T06:50:35Z",
+  "news:https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html": "2026-12-01T11:59:52Z",
   "news:https://thehackernews.com/2026/11/nodejs-fixes-16-flaws-including-http2.html": "2026-11-12T09:23:08Z",
   "news:https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html": "2026-11-27T23:47:24Z",
   "news:https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html": "2026-11-25T14:41:45Z",
@@ -422,6 +425,7 @@
   "news:https://thehackernews.com/2026/11/we-built-agent-that-broke-all-of-our.html": "2026-11-11T12:44:41Z",
   "news:https://thehackernews.com/2026/11/web3auth-flaw-exploited-to-steal-keplr.html": "2026-11-09T11:40:54Z",
   "news:https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html": "2026-11-24T11:10:04Z",
+  "news:https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html": "2026-12-01T11:59:41Z",
   "news:https://thehackernews.com/2026/11/weekly-recap-critical-cves-linux-ddos.html": "2026-11-02T18:38:50Z",
   "news:https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html": "2026-11-17T02:15:46Z",
   "news:https://thehackernews.com/2026/11/weekly-recap-sshole-exploited-apt-root.html": "2026-11-09T15:17:26Z",
@@ -655,6 +659,7 @@
   "news:https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/": "2026-11-11T23:13:30Z",
   "news:https://www.bleepingcomputer.com/news/security/ahold-delhaize-cyberattack-affects-services-across-us-and-europe/": "2026-10-20T11:54:57Z",
   "news:https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/": "2026-11-24T11:09:51Z",
+  "news:https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/": "2026-12-01T11:59:38Z",
   "news:https://www.bleepingcomputer.com/news/security/ai-coding-agents-hijacked-using-agentsmd-file-in-downloads-folder/": "2026-10-25T15:51:47Z",
   "news:https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/": "2026-11-30T23:29:00Z",
   "news:https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/": "2026-11-18T01:44:11Z",
@@ -780,6 +785,7 @@
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-barracuda-email-security-gateway-flaws-to-get-root-access/": "2026-11-10T10:41:35Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-cisco-sd-wan-flaw-to-deploy-custom-keydrift-malware/": "2026-10-29T19:19:08Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-collabora-rce-flaw-to-backdoor-nextcloud-servers/": "2026-10-16T21:24:22Z",
+  "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/": "2026-12-01T11:59:48Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/": "2026-11-22T22:53:49Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-siteguard-waf-flaw-to-run-commands-as-system-root/": "2026-10-18T14:48:51Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/": "2026-11-09T16:26:42Z",
@@ -955,6 +961,7 @@
   "news:https://www.darkreading.com/application-security/in-the-wild-attack-ai-agents-trust-markdown": "2026-10-26T21:23:22Z",
   "news:https://www.darkreading.com/application-security/microsoft-rce-bug-windows-paint-confusion": "2026-11-09T22:06:38Z",
   "news:https://www.darkreading.com/application-security/php2shell-bugs-red-alert-security-industry": "2026-10-21T20:14:45Z",
+  "news:https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos": "2026-12-01T11:59:43Z",
   "news:https://www.darkreading.com/application-security/undead-software-projects-raise-security-risks": "2026-10-30T15:14:51Z",
   "news:https://www.darkreading.com/cloud-security/agentcorruption-aws-environments-at-risk-single-prompt": "2026-10-16T21:24:22Z",
   "news:https://www.darkreading.com/cloud-security/attackers-hello-scale-cloud-attack": "2026-11-11T21:15:48Z",
@@ -1407,6 +1414,7 @@
   "news:https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/": "2026-11-28T14:22:42Z",
   "news:https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/": "2026-11-23T13:19:03Z",
   "news:https://www.securityweek.com/sap-patches-critical-icm2shell-proxygate-vulnerabilities/": "2026-11-10T15:30:43Z",
+  "news:https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/": "2026-12-01T11:59:56Z",
   "news:https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/": "2026-11-21T17:40:09Z",
   "news:https://www.securityweek.com/secrets-management-firm-infisical-valued-at-600-million-after-40-million-raise/": "2026-10-28T10:10:00Z",
   "news:https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/": "2026-11-26T23:56:48Z",
