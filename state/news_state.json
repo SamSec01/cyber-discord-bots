@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-01T11:59:58Z"
+  "last_run": "2026-12-02T10:10:24Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -771,6 +771,7 @@
   "news:https://www.bleepingcomputer.com/news/security/ghostmap-android-flaw-lets-malicious-app-trigger-persistent-boot-loop/": "2026-11-05T09:24:05Z",
   "news:https://www.bleepingcomputer.com/news/security/gitlab-warns-of-new-max-severity-code-execution-vulnerability/": "2026-10-22T11:55:50Z",
   "news:https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/": "2026-11-24T11:10:02Z",
+  "news:https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/": "2026-12-02T10:10:22Z",
   "news:https://www.bleepingcomputer.com/news/security/google-calendar-phishing-campaign-hijacks-sessions-bypasses-mfa/": "2026-11-04T15:40:53Z",
   "news:https://www.bleepingcomputer.com/news/security/google-disrupts-million-device-xcpe-android-malware-botnet-bans-tv-box-maker/": "2026-11-02T18:38:52Z",
   "news:https://www.bleepingcomputer.com/news/security/google-llmjacking-attacks-rack-up-1-million-in-cloud-ai-charges/": "2026-11-03T19:24:17Z",
@@ -914,6 +915,7 @@
   "news:https://www.bleepingcomputer.com/news/security/truffle-security-launches-program-to-revoke-14-million-live-secrets/": "2026-11-05T20:32:19Z",
   "news:https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/": "2026-11-15T16:00:31Z",
   "news:https://www.bleepingcomputer.com/news/security/turla-hackers-use-new-ceral-malware-to-spy-on-govt-exchange-servers/": "2026-11-10T10:41:33Z",
+  "news:https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": "2026-12-02T10:10:16Z",
   "news:https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/": "2026-11-25T23:23:32Z",
   "news:https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/": "2026-11-18T01:44:13Z",
   "news:https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/": "2026-11-03T14:41:11Z",
@@ -961,6 +963,7 @@
   "news:https://www.darkreading.com/application-security/in-the-wild-attack-ai-agents-trust-markdown": "2026-10-26T21:23:22Z",
   "news:https://www.darkreading.com/application-security/microsoft-rce-bug-windows-paint-confusion": "2026-11-09T22:06:38Z",
   "news:https://www.darkreading.com/application-security/php2shell-bugs-red-alert-security-industry": "2026-10-21T20:14:45Z",
+  "news:https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell": "2026-12-02T10:10:11Z",
   "news:https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos": "2026-12-01T11:59:43Z",
   "news:https://www.darkreading.com/application-security/undead-software-projects-raise-security-risks": "2026-10-30T15:14:51Z",
   "news:https://www.darkreading.com/cloud-security/agentcorruption-aws-environments-at-risk-single-prompt": "2026-10-16T21:24:22Z",
@@ -969,6 +972,8 @@
   "news:https://www.darkreading.com/cloud-security/email-bombing-external-teams-chats-repeatable-access-path": "2026-10-27T21:24:59Z",
   "news:https://www.darkreading.com/cloud-security/llmjacking-thriving-cybercriminal-enterprise": "2026-11-03T16:37:58Z",
   "news:https://www.darkreading.com/cloud-security/marvell-microsoft-oracle-standardize-data-center-hardware-security": "2026-10-21T20:55:28Z",
+  "news:https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026": "2026-12-02T10:10:09Z",
+  "news:https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents": "2026-12-02T10:10:20Z",
   "news:https://www.darkreading.com/cloud-security/tidb-breach-flawed-cloud-security": "2026-10-21T21:56:23Z",
   "news:https://www.darkreading.com/cyber-risk/3-frameworks-cisos-ai-liability": "2026-10-27T21:56:10Z",
   "news:https://www.darkreading.com/cyber-risk/9-cyber-awareness-tips-todays-maze-threats": "2026-11-03T16:38:00Z",
@@ -1053,6 +1058,7 @@
   "news:https://www.darkreading.com/cybersecurity-operations/australian-govt-ai-incident-reporting": "2026-10-16T21:24:22Z",
   "news:https://www.darkreading.com/cybersecurity-operations/behind-the-scenes-how-operation-blackout-went-down": "2026-10-30T22:57:43Z",
   "news:https://www.darkreading.com/cybersecurity-operations/black-hat-india-2026-landmark-debut": "2026-11-09T21:13:43Z",
+  "news:https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience": "2026-12-02T10:10:14Z",
   "news:https://www.darkreading.com/cybersecurity-operations/cyber-experts-fight-artex-antifox": "2026-11-12T22:29:40Z",
   "news:https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide": "2026-11-27T05:51:43Z",
   "news:https://www.darkreading.com/cybersecurity-operations/cyber-resilience-starts-with-iam": "2026-10-16T21:24:22Z",
@@ -1114,6 +1120,7 @@
   "news:https://www.darkreading.com/insider-threats/texas-laptop-farms-north-korean-it-workers": "2026-10-22T21:19:15Z",
   "news:https://www.darkreading.com/iot/clingstun-vulnerable-iot-devices-proxy-nodes": "2026-10-16T21:24:22Z",
   "news:https://www.darkreading.com/iot/exposed-healthcare-systems-quantum-ready": "2026-10-16T21:24:22Z",
+  "news:https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs": "2026-12-02T10:10:18Z",
   "news:https://www.darkreading.com/mobile-security/apt29-watering-holes-target-mobile-users": "2026-11-05T20:32:15Z",
   "news:https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai": "2026-11-13T23:10:39Z",
   "news:https://www.darkreading.com/perimeter/anthropic-ingredients-future-ai-worms": "2026-10-16T21:24:22Z",
@@ -1383,6 +1390,7 @@
   "news:https://www.securityweek.com/over-41000-dhs-employee-records-leaked-online/": "2026-10-29T13:27:46Z",
   "news:https://www.securityweek.com/over-a-dozen-organizations-hit-in-qubole-supply-chain-attack/": "2026-11-10T13:56:25Z",
   "news:https://www.securityweek.com/passkeys-are-better-than-passwords-but-they-are-not-enough/": "2026-10-30T14:18:25Z",
+  "news:https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/": "2026-12-02T10:10:07Z",
   "news:https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/": "2026-11-25T04:22:40Z",
   "news:https://www.securityweek.com/pentagon-renames-cdao-super-intelligence-office/": "2026-11-15T13:21:02Z",
   "news:https://www.securityweek.com/php-patches-seven-critical-rce-vulnerabilities/": "2026-11-20T21:22:20Z",
