@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-05T14:46:50Z"
+  "last_run": "2026-12-05T22:03:26Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -692,6 +692,7 @@
   "news:https://www.bleepingcomputer.com/news/security/3-ways-ai-agents-already-operate-in-your-browser/": "2026-10-29T15:16:24Z",
   "news:https://www.bleepingcomputer.com/news/security/7-tips-for-complying-with-cjis-password-and-mfa-requirements/": "2026-11-17T02:15:54Z",
   "news:https://www.bleepingcomputer.com/news/security/abandoned-popcorn-time-app-exposed-millions-of-device-to-rce-attacks/": "2026-10-23T21:17:00Z",
+  "news:https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": "2026-12-05T22:03:08Z",
   "news:https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/": "2026-11-11T23:13:30Z",
   "news:https://www.bleepingcomputer.com/news/security/ahold-delhaize-cyberattack-affects-services-across-us-and-europe/": "2026-10-20T11:54:57Z",
   "news:https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/": "2026-11-24T11:09:51Z",
@@ -837,6 +838,7 @@
   "news:https://www.bleepingcomputer.com/news/security/hackers-hijack-cpguard-autoupdate-to-deploy-backdoor-steal-data/": "2026-11-03T23:06:07Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-hijack-d-link-ubiquiti-devices-to-resell-your-stolen-bandwidth/": "2026-10-16T21:24:22Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/": "2026-11-26T15:29:40Z",
+  "news:https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/": "2026-12-05T22:03:22Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-max-severity-gitlab-flaw-in-attacks/": "2026-10-30T13:23:49Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-now-scanning-systems-for-recently-patched-oracle-flaw/": "2026-10-28T13:25:22Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/": "2026-11-12T10:24:50Z",
@@ -871,6 +873,7 @@
   "news:https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/": "2026-10-30T15:14:55Z",
   "news:https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/": "2026-11-28T21:49:05Z",
   "news:https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/": "2026-11-25T14:41:52Z",
+  "news:https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": "2026-12-05T22:03:17Z",
   "news:https://www.bleepingcomputer.com/news/security/metamask-says-recent-attack-didnt-affect-wallet-infrastructure/": "2026-11-06T09:48:22Z",
   "news:https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/": "2026-11-24T21:23:13Z",
   "news:https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/": "2026-11-22T17:55:48Z",
@@ -978,6 +981,7 @@
   "news:https://www.bleepingcomputer.com/news/security/warp-discloses-breach-exposing-ai-agent-logs-user-telemetry-data/": "2026-10-27T17:08:50Z",
   "news:https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": "2026-11-29T19:26:56Z",
   "news:https://www.bleepingcomputer.com/news/security/when-an-ai-agent-is-the-incident-the-identity-record-is-the-evidence/": "2026-10-26T15:25:06Z",
+  "news:https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": "2026-12-05T22:03:12Z",
   "news:https://www.bleepingcomputer.com/news/security/wordpress-seo-plugin-rank-math-compromised-to-backdoor-websites/": "2026-10-19T21:52:50Z",
   "news:https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/": "2026-11-03T22:08:25Z",
   "news:https://www.bleepingcomputer.com/news/security/york-university-breach-exposed-personal-information-dating-to-2007/": "2026-11-09T22:06:40Z",
@@ -1263,6 +1267,7 @@
   "news:https://www.securityweek.com/amplifon-americas-data-breach-impacts-1-3-million/": "2026-11-09T11:40:56Z",
   "news:https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/": "2026-11-26T05:13:39Z",
   "news:https://www.securityweek.com/androids-november-2026-updates-patch-over-200-vulnerabilities/": "2026-11-03T12:41:34Z",
+  "news:https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/": "2026-12-05T22:03:10Z",
   "news:https://www.securityweek.com/anthropic-acquires-confidential-ai-startup-opaque-systems/": "2026-10-19T08:07:50Z",
   "news:https://www.securityweek.com/anthropic-files-for-potentially-the-biggest-ipo-ever-as-ceo-warns-of-risk-to-humanity-from-ai/": "2026-10-26T20:22:07Z",
   "news:https://www.securityweek.com/anthropic-rolls-out-mythos-5-2-with-improved-bug-hunting-fewer-sandbox-escapes/": "2026-11-10T12:41:39Z",
@@ -1339,6 +1344,7 @@
   "news:https://www.securityweek.com/ex-openai-worker-accused-of-bugging-conference-room-planned-to-fly-to-saudi-arabia-prosecutors-say/": "2026-10-20T13:10:16Z",
   "news:https://www.securityweek.com/exploited-fortinet-bug-linked-to-stealthy-fortigate-implant-in-telecom-hack/": "2026-10-19T11:23:56Z",
   "news:https://www.securityweek.com/exploited-outlook-zero-day-among-1094-flaws-patched-by-microsoft/": "2026-11-10T19:26:02Z",
+  "news:https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/": "2026-12-05T22:03:15Z",
   "news:https://www.securityweek.com/f5-juniper-networks-patch-critical-vulnerabilities/": "2026-10-16T21:24:22Z",
   "news:https://www.securityweek.com/faa-ground-stop-issued-due-to-extraordinary-circumstances/": "2026-11-13T22:30:12Z",
   "news:https://www.securityweek.com/fbi-flags-over-600-addresses-tied-to-north-koreas-binance-heist/": "2026-11-02T09:28:57Z",
@@ -1403,6 +1409,7 @@
   "news:https://www.securityweek.com/italys-meloni-blames-pro-russian-hackers-for-leak-of-foreign-ministers-data-on-the-dark-web/": "2026-11-09T12:44:58Z",
   "news:https://www.securityweek.com/ivanti-patches-two-more-zero-days-exploited-in-connect-secure-attack-chain/": "2026-11-02T08:11:24Z",
   "news:https://www.securityweek.com/japan-announces-emergency-cybersecurity-package-following-a-wave-of-attacks/": "2026-11-06T18:34:42Z",
+  "news:https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/": "2026-12-05T22:03:24Z",
   "news:https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak/": "2026-11-21T10:20:25Z",
   "news:https://www.securityweek.com/law-enforcement-disrupts-gootloader-castlerat-and-stealc-infrastructure/": "2026-11-13T11:17:45Z",
   "news:https://www.securityweek.com/litellm-compromised-in-fresh-supply-chain-attack/": "2026-10-23T08:58:41Z",
@@ -1509,6 +1516,7 @@
   "news:https://www.securityweek.com/tor-updates-dos-defenses-again-as-relay-attacks-continue/": "2026-11-16T18:58:25Z",
   "news:https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/": "2026-11-27T05:51:49Z",
   "news:https://www.securityweek.com/uber-data-breach-impacts-150000-people/": "2026-11-16T18:58:34Z",
+  "news:https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/": "2026-12-05T22:03:19Z",
   "news:https://www.securityweek.com/uk-cyber-chief-says-the-uk-will-face-ai-cyberattacks-on-critical-infrastructure-by-2028/": "2026-11-03T10:41:47Z",
   "news:https://www.securityweek.com/uk-legal-aid-agency-hack-scope-widens-after-forensic-review/": "2026-10-16T21:24:22Z",
   "news:https://www.securityweek.com/ukrainian-hive-and-nefilim-ransomware-affiliate-gets-70-months-in-us-prison/": "2026-10-28T15:14:42Z",
