@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-05T05:54:18Z"
+  "last_run": "2026-12-05T14:46:50Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -455,6 +455,7 @@
   "news:https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": "2026-12-03T12:44:12Z",
+  "news:https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": "2026-12-05T14:46:44Z",
   "news:https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html": "2026-12-04T23:58:57Z",
   "news:https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": "2026-12-04T08:12:44Z",
@@ -464,10 +465,12 @@
   "news:https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": "2026-12-04T08:12:39Z",
   "news:https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html": "2026-12-04T08:12:31Z",
+  "news:https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": "2026-12-05T14:46:48Z",
   "news:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": "2026-12-04T17:11:16Z",
   "news:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": "2026-12-04T23:58:54Z",
   "news:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": "2026-12-04T17:11:19Z",
   "news:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": "2026-12-05T05:54:03Z",
+  "news:https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": "2026-12-05T14:46:46Z",
   "news:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": "2026-12-03T12:44:19Z",
   "news:https://therecord.media/23andme-california-data-breach-settlement": "2026-10-20T19:04:24Z",
@@ -770,6 +773,7 @@
   "news:https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/": "2026-11-05T16:51:18Z",
   "news:https://www.bleepingcomputer.com/news/security/discord-to-let-search-engines-index-public-server-messages/": "2026-10-28T19:17:10Z",
   "news:https://www.bleepingcomputer.com/news/security/dizigom-illegal-streaming-service-with-21m-monthly-visits-shuts-down/": "2026-11-19T17:27:56Z",
+  "news:https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/": "2026-12-05T14:46:42Z",
   "news:https://www.bleepingcomputer.com/news/security/dreamhost-confirms-data-breach-exposed-ftp-logins-and-webmail-sessions/": "2026-11-04T19:44:42Z",
   "news:https://www.bleepingcomputer.com/news/security/dreamhost-forces-email-ftp-sftp-password-resets-in-ongoing-incident/": "2026-10-26T19:58:43Z",
   "news:https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/": "2026-11-20T13:26:03Z",
@@ -786,6 +790,7 @@
   "news:https://www.bleepingcomputer.com/news/security/f5-releases-out-of-band-patches-for-critical-nginx-vulnerabilities/": "2026-10-19T14:05:34Z",
   "news:https://www.bleepingcomputer.com/news/security/fake-arch-linux-packages-push-malware-with-root-privileges/": "2026-10-16T21:24:22Z",
   "news:https://www.bleepingcomputer.com/news/security/fake-crypto-app-on-apple-app-store-linked-to-23k-wallet-theft/": "2026-10-29T20:07:08Z",
+  "news:https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/": "2026-12-05T14:46:35Z",
   "news:https://www.bleepingcomputer.com/news/security/fake-openai-spacex-events-used-to-steal-microsoft-google-accounts/": "2026-11-05T22:15:18Z",
   "news:https://www.bleepingcomputer.com/news/security/fake-security-tools-on-github-push-backdoors-and-infostealers/": "2026-11-06T19:39:40Z",
   "news:https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages/": "2026-11-17T10:52:26Z",
@@ -1004,6 +1009,7 @@
   "news:https://www.darkreading.com/application-security/undead-software-projects-raise-security-risks": "2026-10-30T15:14:51Z",
   "news:https://www.darkreading.com/cloud-security/agentcorruption-aws-environments-at-risk-single-prompt": "2026-10-16T21:24:22Z",
   "news:https://www.darkreading.com/cloud-security/attackers-hello-scale-cloud-attack": "2026-11-11T21:15:48Z",
+  "news:https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent": "2026-12-05T14:46:33Z",
   "news:https://www.darkreading.com/cloud-security/cloud-security-alliance-survey-data-loss-prevention-detects-data-loss": "2026-10-21T20:14:47Z",
   "news:https://www.darkreading.com/cloud-security/email-bombing-external-teams-chats-repeatable-access-path": "2026-10-27T21:24:59Z",
   "news:https://www.darkreading.com/cloud-security/llmjacking-thriving-cybercriminal-enterprise": "2026-11-03T16:37:58Z",
@@ -1151,7 +1157,9 @@
   "news:https://www.darkreading.com/ics-ot-security/eu-grocers-unpatched-fridge-firmware-french": "2026-10-22T20:55:59Z",
   "news:https://www.darkreading.com/ics-ot-security/europes-freezer-hacks-spread-so-far-so-fast": "2026-11-06T14:43:21Z",
   "news:https://www.darkreading.com/ics-ot-security/fresh-european-fridge-attacks-cold-chain-security": "2026-11-03T23:06:04Z",
+  "news:https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks": "2026-12-05T14:46:37Z",
   "news:https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure": "2026-11-24T21:23:24Z",
+  "news:https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought": "2026-12-05T14:46:39Z",
   "news:https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges": "2026-11-23T13:18:46Z",
   "news:https://www.darkreading.com/identity-access-management-security/beyond-phishing-resistant-yubico-identity-verification-gap": "2026-11-04T13:35:10Z",
   "news:https://www.darkreading.com/identity-access-management-security/connectwise-disables-cloud-backups-downstream-msps": "2026-10-19T21:15:21Z",
