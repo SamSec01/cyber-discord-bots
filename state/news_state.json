@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-04T23:59:10Z"
+  "last_run": "2026-12-05T05:54:18Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -442,6 +442,8 @@
   "news:https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": "2026-12-04T23:59:08Z",
   "news:https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": "2026-12-03T12:44:12Z",
+  "news:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html": "2026-12-05T05:54:05Z",
+  "news:https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": "2026-12-05T05:54:00Z",
   "news:https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html": "2026-12-04T17:11:14Z",
   "news:https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": "2026-12-04T17:11:23Z",
   "news:https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": "2026-12-03T12:44:12Z",
@@ -465,6 +467,7 @@
   "news:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": "2026-12-04T17:11:16Z",
   "news:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": "2026-12-04T23:58:54Z",
   "news:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": "2026-12-04T17:11:19Z",
+  "news:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": "2026-12-05T05:54:03Z",
   "news:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": "2026-12-03T12:44:19Z",
   "news:https://therecord.media/23andme-california-data-breach-settlement": "2026-10-20T19:04:24Z",
@@ -695,6 +698,7 @@
   "news:https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/": "2026-11-18T01:44:11Z",
   "news:https://www.bleepingcomputer.com/news/security/alpine-linux-rebuilds-gitlab-after-attempted-rce-attack/": "2026-11-01T15:23:38Z",
   "news:https://www.bleepingcomputer.com/news/security/amazon-says-php2shell-exploitation-began-4-days-before-patches/": "2026-10-22T13:12:07Z",
+  "news:https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": "2026-12-05T05:54:16Z",
   "news:https://www.bleepingcomputer.com/news/security/android-gets-ai-defenses-against-messaging-scams-fake-calls/": "2026-10-16T21:24:22Z",
   "news:https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/": "2026-11-12T19:40:35Z",
   "news:https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/": "2026-11-19T08:02:37Z",
@@ -749,11 +753,13 @@
   "news:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": "2026-11-29T11:06:04Z",
   "news:https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/": "2026-11-30T23:28:51Z",
   "news:https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/": "2026-11-18T01:44:15Z",
+  "news:https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/": "2026-12-05T05:54:07Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-blockstrap-flaw-lets-hackers-run-code-on-magento-servers/": "2026-10-16T21:24:24Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-http2shell-brotli-vulnerability-triggers-emergency-patches/": "2026-10-26T17:06:25Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/": "2026-11-19T00:33:56Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/": "2026-10-30T21:56:53Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/": "2026-11-20T21:22:12Z",
+  "news:https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/": "2026-12-05T05:54:12Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-xen-orchestra-auth-bypass-flaw-exploited-to-hijack-vm-servers/": "2026-11-10T16:35:14Z",
   "news:https://www.bleepingcomputer.com/news/security/ctm360-exposes-fake-gift-card-scams-exploiting-trusted-brands/": "2026-11-07T14:28:47Z",
   "news:https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/": "2026-11-14T17:56:02Z",
@@ -1073,6 +1079,7 @@
   "news:https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian": "2026-11-24T01:02:24Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/state-bank-india-customer-pii-data-leak": "2026-10-23T03:58:20Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/venezuelan-cartel-malware-honcho-nabbed-atm-jackpotting": "2026-10-16T21:24:22Z",
+  "news:https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account": "2026-12-05T05:54:09Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/yam-store-phishing-network-behind-billion-messages": "2026-10-16T21:24:22Z",
   "news:https://www.darkreading.com/cybersecurity-analytics/ai-scramble-cybersecurity-ma-boom": "2026-10-16T21:24:22Z",
   "news:https://www.darkreading.com/cybersecurity-analytics/benchmarking-security-of-ai-models-poses-challenges": "2026-10-27T01:12:40Z",
@@ -1118,6 +1125,7 @@
   "news:https://www.darkreading.com/cybersecurity-operations/test-takers-ai-exam-security-catch-up": "2026-11-13T14:39:18Z",
   "news:https://www.darkreading.com/cybersecurity-operations/third-serengeti-sweep-1400-arrests-investigations-mature": "2026-10-28T06:02:22Z",
   "news:https://www.darkreading.com/cybersecurity-operations/uae-transitions-50-government-services-agentic-ai": "2026-10-22T05:22:33Z",
+  "news:https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting": "2026-12-05T05:54:14Z",
   "news:https://www.darkreading.com/cybersecurity-operations/uk-tech-sovereignty-ai-policy": "2026-11-06T22:01:39Z",
   "news:https://www.darkreading.com/cybersecurity-operations/uk-warns-critical-infrastructure-grave-risk": "2026-11-06T09:48:19Z",
   "news:https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise": "2026-11-24T21:23:17Z",
