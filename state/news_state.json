@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-06T20:45:16Z"
+  "last_run": "2026-12-07T02:08:30Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -452,6 +452,7 @@
   "news:https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": "2026-12-04T17:11:23Z",
   "news:https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html": "2026-12-04T23:59:05Z",
+  "news:https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html": "2026-12-07T02:08:15Z",
   "news:https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html": "2026-12-04T08:12:33Z",
   "news:https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html": "2026-12-06T03:20:54Z",
   "news:https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": "2026-12-03T12:44:17Z",
@@ -475,6 +476,7 @@
   "news:https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html": "2026-12-04T08:12:31Z",
   "news:https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": "2026-12-05T14:46:48Z",
   "news:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": "2026-12-04T17:11:16Z",
+  "news:https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": "2026-12-07T02:08:17Z",
   "news:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": "2026-12-04T23:58:54Z",
   "news:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": "2026-12-04T17:11:19Z",
   "news:https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": "2026-12-06T20:45:09Z",
@@ -718,6 +720,7 @@
   "news:https://www.bleepingcomputer.com/news/security/amazon-says-php2shell-exploitation-began-4-days-before-patches/": "2026-10-22T13:12:07Z",
   "news:https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": "2026-12-05T05:54:16Z",
   "news:https://www.bleepingcomputer.com/news/security/android-gets-ai-defenses-against-messaging-scams-fake-calls/": "2026-10-16T21:24:22Z",
+  "news:https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/": "2026-12-07T02:08:21Z",
   "news:https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/": "2026-11-12T19:40:35Z",
   "news:https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/": "2026-11-19T08:02:37Z",
   "news:https://www.bleepingcomputer.com/news/security/apify-rotates-api-tokens-prompts-2fa-resets-after-breach/": "2026-11-12T14:41:19Z",
@@ -815,6 +818,7 @@
   "news:https://www.bleepingcomputer.com/news/security/fbi-cisa-warn-of-cyberattacks-targeting-refrigeration-systems/": "2026-11-06T01:54:36Z",
   "news:https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/": "2026-11-01T20:19:05Z",
   "news:https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/": "2026-11-22T17:55:44Z",
+  "news:https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/": "2026-12-07T02:08:28Z",
   "news:https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/": "2026-11-15T19:11:51Z",
   "news:https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/": "2026-11-02T19:40:51Z",
   "news:https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack/": "2026-11-10T07:57:37Z",
@@ -828,6 +832,7 @@
   "news:https://www.bleepingcomputer.com/news/security/german-military-drone-operations-disrupted-by-cyberattack/": "2026-11-13T17:37:35Z",
   "news:https://www.bleepingcomputer.com/news/security/ghostmap-android-flaw-lets-malicious-app-trigger-persistent-boot-loop/": "2026-11-05T09:24:05Z",
   "news:https://www.bleepingcomputer.com/news/security/gitlab-warns-of-new-max-severity-code-execution-vulnerability/": "2026-10-22T11:55:50Z",
+  "news:https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": "2026-12-07T02:08:13Z",
   "news:https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/": "2026-11-24T11:10:02Z",
   "news:https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/": "2026-12-02T10:10:22Z",
   "news:https://www.bleepingcomputer.com/news/security/google-calendar-phishing-campaign-hijacks-sessions-bypasses-mfa/": "2026-11-04T15:40:53Z",
@@ -897,6 +902,8 @@
   "news:https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/": "2026-11-24T21:23:13Z",
   "news:https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/": "2026-11-22T17:55:48Z",
   "news:https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/": "2026-11-19T23:40:42Z",
+  "news:https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": "2026-12-07T02:08:24Z",
+  "news:https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/": "2026-12-07T02:08:26Z",
   "news:https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/": "2026-11-27T05:51:45Z",
   "news:https://www.bleepingcomputer.com/news/security/mozilla-google-apple-block-compromised-emudhra-ca-certificates/": "2026-10-21T01:07:54Z",
   "news:https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/": "2026-11-04T16:39:43Z",
@@ -1320,6 +1327,7 @@
   "news:https://www.securityweek.com/bluetooth-airplay-pairing-vulnerabilities-patched-across-apple-platforms/": "2026-11-11T07:41:15Z",
   "news:https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/": "2026-11-30T10:16:05Z",
   "news:https://www.securityweek.com/brava-security-emerges-from-stealth-with-15-million-in-funding/": "2026-11-08T12:33:27Z",
+  "news:https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/": "2026-12-07T02:08:19Z",
   "news:https://www.securityweek.com/browsers-block-emudhra-intermediate-cas-over-recoverable-private-keys/": "2026-10-21T11:56:49Z",
   "news:https://www.securityweek.com/bulletproof-host-virtualine-loses-its-domain-to-fbi-seizure/": "2026-10-30T14:18:22Z",
   "news:https://www.securityweek.com/canadian-extradited-to-us-over-cryptomining-hacks-on-university-supercomputers/": "2026-11-04T13:35:21Z",
