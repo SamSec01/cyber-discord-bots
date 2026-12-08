@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-08T00:51:42Z"
+  "last_run": "2026-12-08T11:24:16Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -483,6 +483,8 @@
   "news:https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": "2026-12-07T11:49:26Z",
   "news:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": "2026-12-04T17:11:19Z",
   "news:https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html": "2026-12-08T00:51:35Z",
+  "news:https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": "2026-12-08T11:24:01Z",
+  "news:https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html": "2026-12-08T11:24:05Z",
   "news:https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": "2026-12-06T20:45:09Z",
   "news:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": "2026-12-05T05:54:03Z",
   "news:https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": "2026-12-05T14:46:46Z",
@@ -555,6 +557,7 @@
   "news:https://therecord.media/german-parliament-passes-law-giving-spy-agencies-hacking-power": "2026-11-13T16:39:12Z",
   "news:https://therecord.media/google-dismantles-botnet-hidden-android-tv-boxes": "2026-11-03T20:13:23Z",
   "news:https://therecord.media/gootloader-ransomware-doj-details": "2026-11-13T16:39:07Z",
+  "news:https://therecord.media/greece-tax-portal-myaade-disruption": "2026-12-08T11:24:12Z",
   "news:https://therecord.media/hackers-russia-italy-noname": "2026-11-09T14:01:49Z",
   "news:https://therecord.media/hackers-target-government-windows-systems-asia-new-malware": "2026-10-30T13:23:45Z",
   "news:https://therecord.media/hackers-ukraine-belarus-russia": "2026-11-02T17:42:31Z",
@@ -597,6 +600,7 @@
   "news:https://therecord.media/quest-diagnostics-network-intrusion": "2026-10-23T13:07:20Z",
   "news:https://therecord.media/ransomware-doj-indictment-recovery": "2026-11-27T05:51:58Z",
   "news:https://therecord.media/record-number-of-cyber-incidents-reported-to-uk-regulator": "2026-11-13T13:35:56Z",
+  "news:https://therecord.media/reddit-online-safety-uk-fine": "2026-12-08T11:24:10Z",
   "news:https://therecord.media/resolve-fashion-retailer-data-breach-payment-cards": "2026-10-30T19:33:32Z",
   "news:https://therecord.media/romania-russia-cyberattack-emails": "2026-11-12T13:40:44Z",
   "news:https://therecord.media/russia-cyberattack-beget-cloud": "2026-11-04T14:44:42Z",
@@ -800,6 +804,7 @@
   "news:https://www.bleepingcomputer.com/news/security/discord-to-let-search-engines-index-public-server-messages/": "2026-10-28T19:17:10Z",
   "news:https://www.bleepingcomputer.com/news/security/dizigom-illegal-streaming-service-with-21m-monthly-visits-shuts-down/": "2026-11-19T17:27:56Z",
   "news:https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/": "2026-12-05T14:46:42Z",
+  "news:https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/": "2026-12-08T11:24:14Z",
   "news:https://www.bleepingcomputer.com/news/security/dreamhost-confirms-data-breach-exposed-ftp-logins-and-webmail-sessions/": "2026-11-04T19:44:42Z",
   "news:https://www.bleepingcomputer.com/news/security/dreamhost-forces-email-ftp-sftp-password-resets-in-ongoing-incident/": "2026-10-26T19:58:43Z",
   "news:https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/": "2026-11-20T13:26:03Z",
@@ -1382,6 +1387,7 @@
   "news:https://www.securityweek.com/daylight-lands-80-million-for-ai-powered-security-operations/": "2026-11-12T13:40:42Z",
   "news:https://www.securityweek.com/dead-popcorn-time-updater-put-millions-of-computers-at-risk-of-takeover/": "2026-10-27T10:03:12Z",
   "news:https://www.securityweek.com/digicert-data-breach-impacts-business-customer-information/": "2026-11-06T14:43:23Z",
+  "news:https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/": "2026-12-08T11:24:03Z",
   "news:https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/": "2026-12-06T03:20:52Z",
   "news:https://www.securityweek.com/dreeze-emerges-from-stealth-with-33m-to-rebuild-cloud-apps-after-cyberattacks/": "2026-11-11T11:42:02Z",
   "news:https://www.securityweek.com/drupal-commerce-core-vulnerability-exploited-against-online-stores/": "2026-10-30T12:03:38Z",
@@ -1475,6 +1481,7 @@
   "news:https://www.securityweek.com/meta-fined-887-million-in-italy-over-android-gallery-photos-and-videos-on-facebook/": "2026-11-15T11:09:13Z",
   "news:https://www.securityweek.com/meta-ordered-to-pay-new-mexico-25-billion-for-deceiving-users-about-privacy-on-facebook/": "2026-10-22T08:04:37Z",
   "news:https://www.securityweek.com/meta-shares-top-muse-bug-bounty-findings-as-payouts-reach-1-2-million/": "2026-11-04T09:19:04Z",
+  "news:https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/": "2026-12-08T11:24:08Z",
   "news:https://www.securityweek.com/microsoft-365-outage-disrupts-outlook-exchange-online-and-teams/": "2026-11-12T21:32:07Z",
   "news:https://www.securityweek.com/microsoft-patches-two-dozen-rce-flaws-in-office/": "2026-10-16T21:24:22Z",
   "news:https://www.securityweek.com/microsoft-rules-out-cyberattack-in-outage-warns-of-phishing-campaign/": "2026-11-16T08:41:08Z",
@@ -1581,6 +1588,7 @@
   "news:https://www.securityweek.com/us-agencies-detail-incident-response-practices-for-rogue-ai-agents/": "2026-10-20T15:57:25Z",
   "news:https://www.securityweek.com/us-agencies-urge-organizations-to-harden-refrigeration-controllers/": "2026-11-06T13:57:34Z",
   "news:https://www.securityweek.com/us-cybersecurity-job-postings-fall-26-as-ai-security-engineer-demand-soars/": "2026-10-18T11:10:04Z",
+  "news:https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/": "2026-12-08T11:23:59Z",
   "news:https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/": "2026-11-26T23:56:44Z",
   "news:https://www.securityweek.com/vendor-key-leak-puts-data-of-238000-denver-health-plan-members-at-risk/": "2026-10-27T14:11:45Z",
   "news:https://www.securityweek.com/virtual-event-today-zero-trust-strategies-summit-2/": "2026-10-16T21:24:22Z",
