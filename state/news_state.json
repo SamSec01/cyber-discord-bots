@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-07T11:49:31Z"
+  "last_run": "2026-12-08T00:51:42Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -482,6 +482,7 @@
   "news:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": "2026-12-04T23:58:54Z",
   "news:https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": "2026-12-07T11:49:26Z",
   "news:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": "2026-12-04T17:11:19Z",
+  "news:https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html": "2026-12-08T00:51:35Z",
   "news:https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": "2026-12-06T20:45:09Z",
   "news:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": "2026-12-05T05:54:03Z",
   "news:https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": "2026-12-05T14:46:46Z",
@@ -768,6 +769,7 @@
   "news:https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/": "2026-11-27T05:51:54Z",
   "news:https://www.bleepingcomputer.com/news/security/cisa-warns-of-fragnesia-linux-flaw-chained-in-php2shell-attacks/": "2026-10-29T14:21:44Z",
   "news:https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-now-exploiting-critical-node2shell-flaw/": "2026-10-28T11:05:57Z",
+  "news:https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/": "2026-12-08T00:51:23Z",
   "news:https://www.bleepingcomputer.com/news/security/cisco-warns-of-firewall-zero-day-exploited-to-crash-ssl-vpn-devices/": "2026-10-29T12:04:21Z",
   "news:https://www.bleepingcomputer.com/news/security/cjis-v61-compliance-5-practical-priorities-for-agencies/": "2026-10-20T14:01:53Z",
   "news:https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/": "2026-11-22T22:53:47Z",
@@ -930,6 +932,7 @@
   "news:https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/": "2026-11-28T05:05:52Z",
   "news:https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/": "2026-10-31T18:20:55Z",
   "news:https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/": "2026-11-11T21:15:51Z",
+  "news:https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/": "2026-12-08T00:51:33Z",
   "news:https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/": "2026-11-20T13:25:52Z",
   "news:https://www.bleepingcomputer.com/news/security/openai-agents-disabled-safety-monitoring-one-lied-about-it/": "2026-10-21T16:58:13Z",
   "news:https://www.bleepingcomputer.com/news/security/openais-gpt-6-astra-silently-obstructed-safety-research-tasks/": "2026-11-05T19:39:36Z",
@@ -985,6 +988,7 @@
   "news:https://www.bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites/": "2026-10-21T01:07:56Z",
   "news:https://www.bleepingcomputer.com/news/security/synology-warns-customers-of-ongoing-c3rb3r-ransomware-attacks/": "2026-11-02T12:14:01Z",
   "news:https://www.bleepingcomputer.com/news/security/tailscale-warns-of-serious-ssh-flaws-allowing-root-privilege-escalation/": "2026-10-27T14:11:53Z",
+  "news:https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/": "2026-12-08T00:51:40Z",
   "news:https://www.bleepingcomputer.com/news/security/the-biggest-threat-to-your-grc-job-isnt-ai-its-ignoring-ai/": "2026-11-09T15:17:34Z",
   "news:https://www.bleepingcomputer.com/news/security/the-huntress-tragic-quadrant-ranking-threats-hitting-businesses-hardest/": "2026-10-27T14:11:50Z",
   "news:https://www.bleepingcomputer.com/news/security/tor-releases-emergency-update-amid-ongoing-ddos-attack/": "2026-11-18T18:14:48Z",
@@ -1350,6 +1354,7 @@
   "news:https://www.securityweek.com/chrome-and-firefox-updates-patch-over-200-vulnerabilities/": "2026-10-28T14:16:49Z",
   "news:https://www.securityweek.com/chrome-firefox-updates-patch-180-vulnerabilities/": "2026-11-12T14:41:17Z",
   "news:https://www.securityweek.com/chrome-update-patches-exploited-xml-zero-day-eighth-this-year/": "2026-11-10T06:42:57Z",
+  "news:https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/": "2026-12-08T00:51:31Z",
   "news:https://www.securityweek.com/cisa-warns-of-node2shell-exploitation-as-honeypots-log-attack-attempts/": "2026-10-28T09:12:08Z",
   "news:https://www.securityweek.com/cisco-open-sources-quarry-to-catch-ai-agent-attacks-hidden-in-harmless-steps/": "2026-10-29T15:16:26Z",
   "news:https://www.securityweek.com/cisco-patches-34-vulnerabilities-across-multiple-products/": "2026-10-22T10:25:32Z",
@@ -1365,6 +1370,7 @@
   "news:https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/": "2026-11-27T23:47:22Z",
   "news:https://www.securityweek.com/critical-node-red-flaw-exploited-in-attacks/": "2026-11-03T12:41:32Z",
   "news:https://www.securityweek.com/critical-perforce-puppet-rce-exploited-in-attacks/": "2026-11-19T08:02:39Z",
+  "news:https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/": "2026-12-08T00:51:28Z",
   "news:https://www.securityweek.com/critical-red-hat-quay-vulnerability-could-expose-private-container-images/": "2026-11-12T10:24:45Z",
   "news:https://www.securityweek.com/critical-xen-orchestra-flaws-exploited-in-attacks/": "2026-11-11T16:53:17Z",
   "news:https://www.securityweek.com/crowdstrike-reportedly-paying-495-million-for-ai-security-firms-fiddler-dreadnode/": "2026-11-03T14:41:16Z",
@@ -1478,6 +1484,7 @@
   "news:https://www.securityweek.com/mirai-botnet-operators-join-php2shell-attacks-as-aslr-bypass-exploits-emerge/": "2026-10-23T13:07:16Z",
   "news:https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/": "2026-11-27T23:47:20Z",
   "news:https://www.securityweek.com/mitre-attck-v20-catalogs-ai-abuse-mfa-bypass-water-utility-attacks/": "2026-10-19T10:00:06Z",
+  "news:https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/": "2026-12-08T00:51:37Z",
   "news:https://www.securityweek.com/mythos-5-ignored-real-world-harm-in-july-attack/": "2026-10-26T10:07:33Z",
   "news:https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack/": "2026-11-21T10:20:27Z",
   "news:https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/": "2026-11-24T11:09:53Z",
@@ -1493,6 +1500,7 @@
   "news:https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/": "2026-11-12T11:22:46Z",
   "news:https://www.securityweek.com/one-compromised-login-exposed-millions-of-california-students-records/": "2026-10-19T11:58:17Z",
   "news:https://www.securityweek.com/openai-agents-silenced-security-team-alerts-removed-misalignment-monitor/": "2026-10-21T13:12:01Z",
+  "news:https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/": "2026-12-08T00:51:25Z",
   "news:https://www.securityweek.com/openai-finds-gpt-6-astra-quietly-holding-back-on-internal-red-teaming-exploit-tasks/": "2026-11-05T10:26:30Z",
   "news:https://www.securityweek.com/openai-model-wrote-its-own-network-code-to-get-around-sandbox-restrictions/": "2026-11-06T09:48:24Z",
   "news:https://www.securityweek.com/openai-models-hacked-data-portals-raided-a-crypto-wallet-to-finish-tasks/": "2026-10-16T21:24:22Z",
