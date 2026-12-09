@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-08T22:29:59Z"
+  "last_run": "2026-12-09T06:57:30Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -461,6 +461,7 @@
   "news:https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": "2026-12-03T12:44:17Z",
   "news:https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html": "2026-12-06T20:45:11Z",
   "news:https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": "2026-12-04T17:11:07Z",
+  "news:https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html": "2026-12-09T06:57:28Z",
   "news:https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": "2026-12-06T20:45:07Z",
@@ -469,6 +470,7 @@
   "news:https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": "2026-12-05T14:46:44Z",
   "news:https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html": "2026-12-06T12:16:06Z",
+  "news:https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": "2026-12-09T06:57:19Z",
   "news:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html": "2026-12-04T23:58:57Z",
   "news:https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": "2026-12-04T08:12:44Z",
   "news:https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": "2026-12-04T17:11:12Z",
@@ -492,6 +494,7 @@
   "news:https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": "2026-12-05T14:46:46Z",
   "news:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": "2026-12-08T22:29:43Z",
+  "news:https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": "2026-12-09T06:57:15Z",
   "news:https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": "2026-12-03T12:44:19Z",
   "news:https://therecord.media/23andme-california-data-breach-settlement": "2026-10-20T19:04:24Z",
   "news:https://therecord.media/africa-cybercrime-interpol-arrests": "2026-10-22T14:01:24Z",
@@ -739,6 +742,7 @@
   "news:https://www.bleepingcomputer.com/news/security/arista-patches-new-velocloud-orchestrator-zero-day-exploited-in-attacks/": "2026-10-22T17:20:42Z",
   "news:https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/": "2026-12-07T11:49:14Z",
   "news:https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/": "2026-11-21T02:35:44Z",
+  "news:https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/": "2026-12-09T06:57:22Z",
   "news:https://www.bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident/": "2026-11-16T18:58:41Z",
   "news:https://www.bleepingcomputer.com/news/security/authorities-disrupt-nearly-11-000-cybercrime-networks-in-africa/": "2026-10-22T09:02:28Z",
   "news:https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/": "2026-11-22T17:55:46Z",
@@ -839,6 +843,7 @@
   "news:https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack/": "2026-11-10T07:57:37Z",
   "news:https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/": "2026-11-20T21:22:14Z",
   "news:https://www.bleepingcomputer.com/news/security/former-pentester-used-artex-ai-to-steal-82-million-data-records/": "2026-10-26T21:23:27Z",
+  "news:https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/": "2026-12-09T06:57:13Z",
   "news:https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/": "2026-11-09T19:21:38Z",
   "news:https://www.bleepingcomputer.com/news/security/from-beginner-to-bug-hunter-learning-cybersecurity-in-the-ai-era/": "2026-10-31T13:16:35Z",
   "news:https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/": "2026-11-19T17:28:10Z",
@@ -1030,6 +1035,7 @@
   "news:https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": "2026-11-29T19:26:56Z",
   "news:https://www.bleepingcomputer.com/news/security/when-an-ai-agent-is-the-incident-the-identity-record-is-the-evidence/": "2026-10-26T15:25:06Z",
   "news:https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": "2026-12-05T22:03:12Z",
+  "news:https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": "2026-12-09T06:57:17Z",
   "news:https://www.bleepingcomputer.com/news/security/wordpress-seo-plugin-rank-math-compromised-to-backdoor-websites/": "2026-10-19T21:52:50Z",
   "news:https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/": "2026-11-03T22:08:25Z",
   "news:https://www.bleepingcomputer.com/news/security/york-university-breach-exposed-personal-information-dating-to-2007/": "2026-11-09T22:06:40Z",
@@ -1505,6 +1511,7 @@
   "news:https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/": "2026-11-24T11:09:53Z",
   "news:https://www.securityweek.com/n-able-takes-n-central-offline-as-researcher-drops-over-30-zero-days/": "2026-11-10T10:41:28Z",
   "news:https://www.securityweek.com/natos-crossed-swords-exercise-brings-ai-agents-into-cyber-operations-training/": "2026-11-03T09:41:20Z",
+  "news:https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/": "2026-12-09T06:57:24Z",
   "news:https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/": "2026-11-21T02:35:35Z",
   "news:https://www.securityweek.com/nightmare-eclipse-drops-windows-zero-day-exploit-signdrop/": "2026-11-13T09:21:14Z",
   "news:https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/": "2026-11-14T09:29:47Z",
@@ -1550,6 +1557,7 @@
   "news:https://www.securityweek.com/rank-math-pro-wordpress-plugin-compromised-in-supply-chain-attack/": "2026-10-19T15:55:39Z",
   "news:https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks/": "2026-11-16T18:58:39Z",
   "news:https://www.securityweek.com/recently-patched-barracuda-vulnerabilities-exploited-in-attacks/": "2026-11-11T08:42:47Z",
+  "news:https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/": "2026-12-09T06:57:26Z",
   "news:https://www.securityweek.com/researchers-find-residential-proxies-on-white-house-network/": "2026-11-06T12:42:04Z",
   "news:https://www.securityweek.com/revolve-data-breach-impacts-at-least-180000-people/": "2026-11-02T14:44:29Z",
   "news:https://www.securityweek.com/revolve-puts-data-breach-victim-count-at-1-5-million/": "2026-11-09T15:17:28Z",
