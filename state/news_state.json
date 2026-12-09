@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-09T06:57:30Z"
+  "last_run": "2026-12-09T21:55:35Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -439,6 +439,8 @@
   "news:https://thehackernews.com/2026/11/your-soc-sees-alert-but-does-it-know.html": "2026-11-12T13:40:35Z",
   "news:https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html": "2026-11-05T09:24:02Z",
   "news:https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": "2026-12-03T12:44:12Z",
+  "news:https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-09T21:55:19Z",
+  "news:https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html": "2026-12-09T21:55:33Z",
   "news:https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": "2026-12-04T23:59:08Z",
   "news:https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html": "2026-12-08T22:29:45Z",
   "news:https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html": "2026-12-06T03:20:50Z",
@@ -448,6 +450,7 @@
   "news:https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": "2026-12-06T03:20:45Z",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": "2026-12-06T20:45:02Z",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": "2026-12-08T22:29:57Z",
+  "news:https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html": "2026-12-09T21:55:23Z",
   "news:https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html": "2026-12-06T20:45:05Z",
   "news:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html": "2026-12-05T05:54:05Z",
   "news:https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": "2026-12-05T05:54:00Z",
@@ -456,6 +459,7 @@
   "news:https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html": "2026-12-04T23:59:05Z",
   "news:https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html": "2026-12-07T02:08:15Z",
+  "news:https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html": "2026-12-09T21:55:25Z",
   "news:https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html": "2026-12-04T08:12:33Z",
   "news:https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html": "2026-12-06T03:20:54Z",
   "news:https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": "2026-12-03T12:44:17Z",
@@ -474,6 +478,7 @@
   "news:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html": "2026-12-04T23:58:57Z",
   "news:https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": "2026-12-04T08:12:44Z",
   "news:https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": "2026-12-04T17:11:12Z",
+  "news:https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html": "2026-12-09T21:55:16Z",
   "news:https://thehackernews.com/2026/12/lunex-stealer-targets-european.html": "2026-12-04T23:58:59Z",
   "news:https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": "2026-12-03T12:44:26Z",
   "news:https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": "2026-12-04T08:12:39Z",
@@ -1223,6 +1228,7 @@
   "news:https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks": "2026-12-05T14:46:37Z",
   "news:https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure": "2026-11-24T21:23:24Z",
   "news:https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs": "2026-12-06T20:44:58Z",
+  "news:https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps": "2026-12-09T21:55:28Z",
   "news:https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought": "2026-12-05T14:46:39Z",
   "news:https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges": "2026-11-23T13:18:46Z",
   "news:https://www.darkreading.com/identity-access-management-security/beyond-phishing-resistant-yubico-identity-verification-gap": "2026-11-04T13:35:10Z",
@@ -1288,6 +1294,7 @@
   "news:https://www.ncsc.gov.uk/blogs/one-does-not-simply-defend-agentically": "2026-10-16T21:24:22Z",
   "news:https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier": "2026-12-04T08:12:37Z",
   "news:https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance": "2026-10-16T21:24:22Z",
+  "news:https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts": "2026-12-09T21:55:21Z",
   "news:https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-ai": "2026-10-16T21:24:22Z",
   "news:https://www.ncsc.gov.uk/blogs/water-sector-example-added-to-the-ncscs-secure-connectivity-principles": "2026-10-16T21:24:22Z",
   "news:https://www.ncsc.gov.uk/blogs/when-cyber-attacks-happen-helping-organisations-recover": "2026-10-16T21:24:22Z",
@@ -1483,6 +1490,7 @@
   "news:https://www.securityweek.com/japan-announces-emergency-cybersecurity-package-following-a-wave-of-attacks/": "2026-11-06T18:34:42Z",
   "news:https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/": "2026-12-05T22:03:24Z",
   "news:https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak/": "2026-11-21T10:20:25Z",
+  "news:https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/": "2026-12-09T21:55:30Z",
   "news:https://www.securityweek.com/law-enforcement-disrupts-gootloader-castlerat-and-stealc-infrastructure/": "2026-11-13T11:17:45Z",
   "news:https://www.securityweek.com/litellm-compromised-in-fresh-supply-chain-attack/": "2026-10-23T08:58:41Z",
   "news:https://www.securityweek.com/long-hidden-flaws-patched-in-epics-research-facility-control-software/": "2026-10-28T11:05:59Z",
