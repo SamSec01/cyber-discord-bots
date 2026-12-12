@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-11T20:14:40Z"
+  "last_run": "2026-12-12T10:38:21Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -459,7 +459,9 @@
   "news:https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html": "2026-12-06T20:45:05Z",
   "news:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html": "2026-12-05T05:54:05Z",
   "news:https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html": "2026-12-11T03:39:44Z",
+  "news:https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html": "2026-12-12T10:38:05Z",
   "news:https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": "2026-12-05T05:54:00Z",
+  "news:https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html": "2026-12-12T10:38:19Z",
   "news:https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html": "2026-12-04T17:11:14Z",
   "news:https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": "2026-12-11T03:39:37Z",
   "news:https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": "2026-12-04T17:11:23Z",
@@ -503,10 +505,12 @@
   "news:https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": "2026-12-05T14:46:48Z",
   "news:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": "2026-12-04T17:11:16Z",
   "news:https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": "2026-12-07T02:08:17Z",
+  "news:https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html": "2026-12-12T10:38:17Z",
   "news:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": "2026-12-04T23:58:54Z",
   "news:https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": "2026-12-07T11:49:26Z",
   "news:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": "2026-12-04T17:11:19Z",
   "news:https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html": "2026-12-08T00:51:35Z",
+  "news:https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html": "2026-12-12T10:38:13Z",
   "news:https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": "2026-12-11T03:39:51Z",
   "news:https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": "2026-12-11T20:14:20Z",
   "news:https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": "2026-12-08T11:24:01Z",
@@ -515,6 +519,8 @@
   "news:https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": "2026-12-06T20:45:09Z",
   "news:https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html": "2026-12-11T03:39:46Z",
   "news:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": "2026-12-05T05:54:03Z",
+  "news:https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html": "2026-12-12T10:38:15Z",
+  "news:https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html": "2026-12-12T10:38:08Z",
   "news:https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": "2026-12-05T14:46:46Z",
   "news:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": "2026-12-08T22:29:43Z",
@@ -1154,6 +1160,7 @@
   "news:https://www.darkreading.com/cyberattacks-data-breaches/decades-old-windows-utility-modern-clickfix-attack": "2026-10-21T13:12:06Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/devs-trojanized-claude-code-extension-cursor": "2026-10-30T21:01:44Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images": "2026-12-11T20:14:20Z",
+  "news:https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another": "2026-12-12T10:38:10Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack": "2026-12-11T20:14:21Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/gheist-stolen-github-tokens-cloud-secrets": "2026-10-26T18:30:02Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/hackers-abuse-ai-pen-test-tool-cairn": "2026-10-20T15:24:27Z",
@@ -1292,6 +1299,7 @@
   "news:https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation": "2026-12-11T20:14:23Z",
   "news:https://www.darkreading.com/vulnerabilities-threats/cybersecurity-lexicon-vulnerability-discovery-resilience": "2026-10-19T14:05:36Z",
   "news:https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp": "2026-12-04T17:11:07Z",
+  "news:https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses": "2026-12-12T10:38:03Z",
   "news:https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc": "2026-11-25T23:23:37Z",
   "news:https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines": "2026-11-17T19:27:11Z",
   "news:https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem": "2026-12-10T10:02:16Z",
