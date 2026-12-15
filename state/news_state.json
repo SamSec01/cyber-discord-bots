@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-14T06:35:15Z"
+  "last_run": "2026-12-15T02:54:25Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/": "2026-10-16T21:24:22Z",
@@ -453,7 +453,9 @@
   "news:https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": "2026-12-07T11:49:16Z",
   "news:https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": "2026-12-06T03:20:45Z",
+  "news:https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": "2026-12-15T02:54:14Z",
   "news:https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": "2026-12-11T20:14:30Z",
+  "news:https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": "2026-12-15T02:54:07Z",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": "2026-12-06T20:45:02Z",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": "2026-12-08T22:29:57Z",
   "news:https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html": "2026-12-13T02:25:49Z",
@@ -499,6 +501,7 @@
   "news:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html": "2026-12-04T23:58:57Z",
   "news:https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": "2026-12-04T08:12:44Z",
   "news:https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html": "2026-12-11T03:39:39Z",
+  "news:https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html": "2026-12-15T02:54:23Z",
   "news:https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html": "2026-12-13T16:17:35Z",
   "news:https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": "2026-12-04T17:11:12Z",
   "news:https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": "2026-12-10T10:02:28Z",
@@ -509,6 +512,7 @@
   "news:https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html": "2026-12-14T06:34:57Z",
   "news:https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": "2026-12-11T03:39:35Z",
   "news:https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html": "2026-12-13T02:25:42Z",
+  "news:https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": "2026-12-15T02:54:12Z",
   "news:https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": "2026-12-14T06:35:01Z",
   "news:https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": "2026-12-04T08:12:39Z",
   "news:https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": "2026-12-07T11:49:18Z",
@@ -748,6 +752,7 @@
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-october-windows-server-updates-cause-exchange-issues/": "2026-10-19T09:03:17Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-powertoys-adds-cursorhide-button-lock-mouse-tools/": "2026-10-21T12:21:25Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-sql-server-performance-issues/": "2026-11-12T12:16:54Z",
+  "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": "2026-12-15T02:54:16Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-net-patches-for-critical-brotli-flaw/": "2026-10-26T16:17:40Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5131096-extended-security-update/": "2026-11-10T20:12:36Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-oob-updates-to-distrust-emudhra-certificates/": "2026-10-27T19:09:32Z",
@@ -840,6 +845,7 @@
   "news:https://www.bleepingcomputer.com/news/security/clickfix-has-never-been-bigger-and-ai-tools-are-its-most-convincing-lure-yet/": "2026-10-21T14:57:28Z",
   "news:https://www.bleepingcomputer.com/news/security/closing-the-identity-gap-at-the-service-desk/": "2026-11-05T15:43:02Z",
   "news:https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/": "2026-11-19T00:33:51Z",
+  "news:https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": "2026-12-15T02:54:09Z",
   "news:https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/": "2026-11-20T04:29:35Z",
   "news:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": "2026-11-29T11:06:04Z",
   "news:https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/": "2026-11-30T23:28:51Z",
@@ -1510,6 +1516,7 @@
   "news:https://www.securityweek.com/fbi-says-us-seized-1-2-billion-worth-of-cryptocurrency-stolen-from-binance/": "2026-11-13T02:32:42Z",
   "news:https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/": "2026-11-27T23:47:29Z",
   "news:https://www.securityweek.com/finite-state-raises-27-million-to-secure-software-and-firmware-in-connected-devices/": "2026-11-11T12:44:45Z",
+  "news:https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/": "2026-12-15T02:54:19Z",
   "news:https://www.securityweek.com/florida-student-aid-website-hack-puts-data-of-4-9-million-people-at-risk/": "2026-11-02T15:42:08Z",
   "news:https://www.securityweek.com/former-unit-8200-officers-raise-34-million-for-agentic-secops-startup-mave/": "2026-10-25T11:12:28Z",
   "news:https://www.securityweek.com/fortinet-patches-nearly-100-vulnerabilities/": "2026-11-11T12:44:43Z",
@@ -1687,6 +1694,7 @@
   "news:https://www.securityweek.com/tls-flaws-found-in-goahead-web-server-used-in-hundreds-of-millions-of-devices/": "2026-10-28T13:25:25Z",
   "news:https://www.securityweek.com/today-ciso-forum-virtual-summit-2026-join-global-cybersecurity-leaders/": "2026-11-10T15:30:48Z",
   "news:https://www.securityweek.com/tor-updates-dos-defenses-again-as-relay-attacks-continue/": "2026-11-16T18:58:25Z",
+  "news:https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/": "2026-12-15T02:54:21Z",
   "news:https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/": "2026-11-27T05:51:49Z",
   "news:https://www.securityweek.com/uber-data-breach-impacts-150000-people/": "2026-11-16T18:58:34Z",
   "news:https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/": "2026-12-05T22:03:19Z",
