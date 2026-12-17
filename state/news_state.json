@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-17T01:09:53Z"
+  "last_run": "2026-12-17T07:26:25Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/": "2026-10-19T14:05:32Z",
@@ -12,6 +12,7 @@
   "news:https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/": "2026-11-03T03:35:19Z",
   "news:https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/": "2026-11-05T04:43:55Z",
   "news:https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/": "2026-11-11T18:37:37Z",
+  "news:https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": "2026-12-17T07:26:12Z",
   "news:https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/": "2026-12-04T08:12:46Z",
   "news:https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/": "2026-12-10T10:02:21Z",
   "news:https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/": "2026-12-13T16:17:35Z",
@@ -380,6 +381,7 @@
   "news:https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html": "2026-11-05T09:24:02Z",
   "news:https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html": "2026-12-16T19:41:58Z",
   "news:https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html": "2026-12-16T19:42:07Z",
+  "news:https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html": "2026-12-17T07:26:16Z",
   "news:https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-11T20:14:20Z",
   "news:https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-09T21:55:19Z",
@@ -398,6 +400,7 @@
   "news:https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": "2026-12-11T20:14:30Z",
   "news:https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": "2026-12-17T01:09:37Z",
   "news:https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": "2026-12-15T02:54:07Z",
+  "news:https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html": "2026-12-17T07:26:14Z",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": "2026-12-06T20:45:02Z",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": "2026-12-08T22:29:57Z",
   "news:https://thehackernews.com/2026/12/citizen-developer-security-why-every.html": "2026-12-16T19:42:02Z",
@@ -464,6 +467,7 @@
   "news:https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": "2026-12-04T08:12:39Z",
   "news:https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": "2026-12-07T11:49:18Z",
   "news:https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": "2026-12-03T12:44:12Z",
+  "news:https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html": "2026-12-17T07:26:18Z",
   "news:https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html": "2026-12-11T20:14:20Z",
   "news:https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html": "2026-12-04T08:12:31Z",
   "news:https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": "2026-12-05T14:46:48Z",
@@ -907,6 +911,7 @@
   "news:https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/": "2026-11-26T23:56:53Z",
   "news:https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/": "2026-11-18T18:14:39Z",
   "news:https://www.bleepingcomputer.com/news/security/inside-the-underground-market-for-know-your-client-services/": "2026-10-19T14:05:38Z",
+  "news:https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/": "2026-12-17T07:26:21Z",
   "news:https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": "2026-11-30T23:29:02Z",
   "news:https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/": "2026-11-08T15:57:10Z",
   "news:https://www.bleepingcomputer.com/news/security/ivanti-patches-two-more-connect-secure-zero-days-chained-in-attacks/": "2026-11-02T10:27:21Z",
@@ -1137,6 +1142,7 @@
   "news:https://www.darkreading.com/cyberattacks-data-breaches/hackers-abuse-ai-pen-test-tool-cairn": "2026-10-20T15:24:27Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer": "2026-11-12T11:22:44Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing": "2026-11-26T23:56:46Z",
+  "news:https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses": "2026-12-17T07:26:09Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/microsoft-ai-cyber-risk-report-miss": "2026-11-02T15:42:12Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/microsoft-storm-0940-connectwise-supply-chain-attack": "2026-10-22T22:15:59Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/opera-o-de-influ-ncia-russa-tem-como-alvo-generalizado-a-am-rica-latina": "2026-11-06T22:01:37Z",
@@ -1234,6 +1240,7 @@
   "news:https://www.darkreading.com/threat-intelligence/attackiq-research-reveals-iranian-cyber-groups": "2026-11-19T23:40:53Z",
   "news:https://www.darkreading.com/threat-intelligence/chinese-ai-project-scouts-spies-taiwan-chip-industry": "2026-11-12T01:40:21Z",
   "news:https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems": "2026-12-03T12:44:15Z",
+  "news:https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem": "2026-12-17T07:26:07Z",
   "news:https://www.darkreading.com/threat-intelligence/microsoft-tech-support-scam-operation": "2026-10-19T21:52:48Z",
   "news:https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4": "2026-12-14T06:34:57Z",
   "news:https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline": "2026-11-17T19:27:02Z",
@@ -1363,6 +1370,7 @@
   "news:https://www.securityweek.com/critical-perforce-puppet-rce-exploited-in-attacks/": "2026-11-19T08:02:39Z",
   "news:https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/": "2026-12-08T00:51:28Z",
   "news:https://www.securityweek.com/critical-red-hat-quay-vulnerability-could-expose-private-container-images/": "2026-11-12T10:24:45Z",
+  "news:https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/": "2026-12-17T07:26:23Z",
   "news:https://www.securityweek.com/critical-xen-orchestra-flaws-exploited-in-attacks/": "2026-11-11T16:53:17Z",
   "news:https://www.securityweek.com/crowdstrike-reportedly-paying-495-million-for-ai-security-firms-fiddler-dreadnode/": "2026-11-03T14:41:16Z",
   "news:https://www.securityweek.com/crowdstrike-to-acquire-zscaler-in-43-9-billion-deal/": "2026-11-23T13:19:00Z",
