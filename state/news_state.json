@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-16T19:42:15Z"
+  "last_run": "2026-12-17T01:09:53Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/": "2026-10-19T14:05:32Z",
@@ -396,6 +396,7 @@
   "news:https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": "2026-12-06T03:20:45Z",
   "news:https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": "2026-12-15T02:54:14Z",
   "news:https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": "2026-12-11T20:14:30Z",
+  "news:https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": "2026-12-17T01:09:37Z",
   "news:https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": "2026-12-15T02:54:07Z",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": "2026-12-06T20:45:02Z",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": "2026-12-08T22:29:57Z",
@@ -416,6 +417,7 @@
   "news:https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": "2026-12-11T20:14:27Z",
   "news:https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html": "2026-12-04T23:59:05Z",
   "news:https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html": "2026-12-07T02:08:15Z",
+  "news:https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html": "2026-12-17T01:09:35Z",
   "news:https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html": "2026-12-09T21:55:25Z",
   "news:https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html": "2026-12-04T08:12:33Z",
   "news:https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html": "2026-12-06T03:20:54Z",
@@ -869,6 +871,7 @@
   "news:https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/": "2026-12-06T20:45:00Z",
   "news:https://www.bleepingcomputer.com/news/security/hacker-gets-8-years-for-stealing-33-million-from-taxpayers/": "2026-10-20T14:01:49Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-backdoor-linux-servers-using-trojanized-cwp-web-server/": "2026-11-05T16:51:20Z",
+  "news:https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": "2026-12-17T01:09:44Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/": "2026-11-12T22:29:45Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-disrupt-refrigeration-systems-at-european-supermarkets/": "2026-11-02T14:44:36Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-barracuda-email-security-gateway-flaws-to-get-root-access/": "2026-11-10T10:41:35Z",
@@ -1083,6 +1086,7 @@
   "news:https://www.darkreading.com/cloud-security/tidb-breach-flawed-cloud-security": "2026-10-21T21:56:23Z",
   "news:https://www.darkreading.com/cyber-risk/3-frameworks-cisos-ai-liability": "2026-10-27T21:56:10Z",
   "news:https://www.darkreading.com/cyber-risk/9-cyber-awareness-tips-todays-maze-threats": "2026-11-03T16:38:00Z",
+  "news:https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain": "2026-12-17T01:09:49Z",
   "news:https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github": "2026-11-10T19:25:57Z",
   "news:https://www.darkreading.com/cyber-risk/ai-gave-your-incident-archive-second-job": "2026-11-06T19:39:38Z",
   "news:https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years": "2026-11-28T21:48:52Z",
@@ -1169,6 +1173,7 @@
   "news:https://www.darkreading.com/cybersecurity-operations/germany-crime-service-investment-fraud": "2026-11-03T23:06:02Z",
   "news:https://www.darkreading.com/cybersecurity-operations/getting-past-post-quantum-cryptography-discovery": "2026-11-13T03:37:51Z",
   "news:https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data": "2026-11-25T23:23:21Z",
+  "news:https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots": "2026-12-17T01:09:51Z",
   "news:https://www.darkreading.com/cybersecurity-operations/incidents-move-fast-pen-paper": "2026-11-04T15:40:51Z",
   "news:https://www.darkreading.com/cybersecurity-operations/investors-dish-new-startsup-what-back-next": "2026-11-02T14:44:29Z",
   "news:https://www.darkreading.com/cybersecurity-operations/japan-emergency-funding-cybersecurity-ai-assisted-breaches": "2026-11-12T00:06:31Z",
@@ -1219,6 +1224,7 @@
   "news:https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs": "2026-12-02T10:10:18Z",
   "news:https://www.darkreading.com/mobile-security/apt29-watering-holes-target-mobile-users": "2026-11-05T20:32:15Z",
   "news:https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai": "2026-11-13T23:10:39Z",
+  "news:https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365": "2026-12-17T01:09:46Z",
   "news:https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat": "2026-11-19T00:33:49Z",
   "news:https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn": "2026-11-26T05:13:34Z",
   "news:https://www.darkreading.com/physical-security/russia-cyber-war-belarus-steps-forward": "2026-10-30T08:19:27Z",
@@ -1250,6 +1256,7 @@
   "news:https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys": "2026-12-13T16:17:52Z",
   "news:https://www.darkreading.com/vulnerabilities-threats/november-patch-tuesday-cornucopia-cves": "2026-11-10T23:01:54Z",
   "news:https://www.darkreading.com/vulnerabilities-threats/onlyfans-copyright-takedowns-expose-compromised-websites": "2026-10-19T15:55:37Z",
+  "news:https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers": "2026-12-17T01:09:42Z",
   "news:https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models": "2026-11-17T19:27:00Z",
   "news:https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network": "2026-12-06T12:15:59Z",
   "news:https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration": "2026-12-04T23:58:52Z",
@@ -1368,6 +1375,7 @@
   "news:https://www.securityweek.com/digicert-data-breach-impacts-business-customer-information/": "2026-11-06T14:43:23Z",
   "news:https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/": "2026-12-08T11:24:03Z",
   "news:https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/": "2026-12-06T03:20:52Z",
+  "news:https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/": "2026-12-17T01:09:40Z",
   "news:https://www.securityweek.com/dreeze-emerges-from-stealth-with-33m-to-rebuild-cloud-apps-after-cyberattacks/": "2026-11-11T11:42:02Z",
   "news:https://www.securityweek.com/drupal-commerce-core-vulnerability-exploited-against-online-stores/": "2026-10-30T12:03:38Z",
   "news:https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/": "2026-11-27T23:47:13Z",
