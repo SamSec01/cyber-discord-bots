@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-18T01:50:24Z"
+  "last_run": "2026-12-18T07:25:04Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/": "2026-10-19T14:05:32Z",
@@ -429,6 +429,7 @@
   "news:https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html": "2026-12-13T16:17:35Z",
   "news:https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html": "2026-12-17T14:30:03Z",
   "news:https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html": "2026-12-13T02:25:54Z",
+  "news:https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html": "2026-12-18T07:24:54Z",
   "news:https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": "2026-12-03T12:44:17Z",
   "news:https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html": "2026-12-06T20:45:11Z",
   "news:https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": "2026-12-04T17:11:07Z",
@@ -516,6 +517,7 @@
   "news:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": "2026-12-08T22:29:43Z",
   "news:https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": "2026-12-09T06:57:15Z",
   "news:https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": "2026-12-03T12:44:19Z",
+  "news:https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html": "2026-12-18T07:25:02Z",
   "news:https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html": "2026-12-15T22:16:19Z",
   "news:https://therecord.media/23andme-california-data-breach-settlement": "2026-10-20T19:04:24Z",
   "news:https://therecord.media/africa-cybercrime-interpol-arrests": "2026-10-22T14:01:24Z",
@@ -712,6 +714,7 @@
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-remote-desktop-failures-caused-by-recent-windows-updates/": "2026-10-29T15:16:28Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-smart-app-control-broken-by-october-windows-update/": "2026-11-02T14:44:31Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-usb-audio-issues-caused-by-september-security-updates/": "2026-11-11T11:42:04Z",
+  "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": "2026-12-18T07:24:52Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-new-windows-emergency-updates-fix-activation-licensing-failures/": "2026-11-16T08:41:10Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/": "2026-11-10T19:26:00Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-now-automatically-installs-windows-11-26h2-on-personal-and-unmanaged-pcs/": "2026-11-21T17:40:14Z",
@@ -731,6 +734,7 @@
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/": "2026-11-24T01:02:40Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-remote-lock-for-lost-or-stolen-windows-devices/": "2026-11-18T09:19:14Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-tests-new-edge-lockdown-mode-that-disables-gpu-apis/": "2026-11-20T13:25:58Z",
+  "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/": "2026-12-18T07:24:58Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-60-days/": "2026-11-17T02:15:44Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-january/": "2026-10-23T17:52:48Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/": "2026-11-21T22:29:29Z",
@@ -1321,6 +1325,7 @@
   "news:https://www.securityweek.com/6-billion-binance-hack-bears-hallmarks-of-north-koreas-tradertraitor/": "2026-10-30T09:14:12Z",
   "news:https://www.securityweek.com/953-online-stores-infected-in-long-lasting-malware-campaign/": "2026-10-26T13:41:34Z",
   "news:https://www.securityweek.com/970000-medi-cal-members-affected-by-paradigm-healthcare-data-breach/": "2026-10-20T09:56:39Z",
+  "news:https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/": "2026-12-18T07:24:49Z",
   "news:https://www.securityweek.com/accenture-dragos-sans-launch-10m-initiative-to-defend-small-us-utilities/": "2026-10-21T04:56:38Z",
   "news:https://www.securityweek.com/access-dental-management-data-breach-impacts-over-340000/": "2026-11-18T09:19:27Z",
   "news:https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/": "2026-12-06T03:20:48Z",
@@ -1387,6 +1392,7 @@
   "news:https://www.securityweek.com/ciso-conversations-ryan-davis-the-unknown-is-where-security-meets-reality/": "2026-11-05T11:22:17Z",
   "news:https://www.securityweek.com/citrix-ivanti-patch-critical-and-high-severity-vulnerabilities/": "2026-11-11T14:00:08Z",
   "news:https://www.securityweek.com/citrix-patches-10-critical-netscaler-vulnerabilities/": "2026-11-13T10:22:46Z",
+  "news:https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/": "2026-12-18T07:24:47Z",
   "news:https://www.securityweek.com/connectwise-suspends-cloud-services-in-response-to-cyberattack/": "2026-10-19T14:05:29Z",
   "news:https://www.securityweek.com/context-bombs-cut-ai-attack-success-by-misleading-agents-with-fake-targets/": "2026-10-21T15:22:02Z",
   "news:https://www.securityweek.com/corma-receives-125-million-to-train-foundation-models-for-defensive-cybersecurity/": "2026-11-18T09:19:25Z",
@@ -1508,6 +1514,7 @@
   "news:https://www.securityweek.com/meta-shares-top-muse-bug-bounty-findings-as-payouts-reach-1-2-million/": "2026-11-04T09:19:04Z",
   "news:https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/": "2026-12-08T11:24:08Z",
   "news:https://www.securityweek.com/microsoft-365-outage-disrupts-outlook-exchange-online-and-teams/": "2026-11-12T21:32:07Z",
+  "news:https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/": "2026-12-18T07:24:56Z",
   "news:https://www.securityweek.com/microsoft-rules-out-cyberattack-in-outage-warns-of-phishing-campaign/": "2026-11-16T08:41:08Z",
   "news:https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/": "2026-12-13T02:25:58Z",
   "news:https://www.securityweek.com/microsoft-struggles-to-restore-email-and-other-services-in-a-global-outage/": "2026-11-13T14:39:20Z",
@@ -1616,6 +1623,7 @@
   "news:https://www.securityweek.com/upwind-security-raises-400-million-at-3-8-billion-valuation/": "2026-10-28T14:16:54Z",
   "news:https://www.securityweek.com/us-agencies-detail-incident-response-practices-for-rogue-ai-agents/": "2026-10-20T15:57:25Z",
   "news:https://www.securityweek.com/us-agencies-urge-organizations-to-harden-refrigeration-controllers/": "2026-11-06T13:57:34Z",
+  "news:https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/": "2026-12-18T07:25:00Z",
   "news:https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/": "2026-12-08T11:23:59Z",
   "news:https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/": "2026-11-26T23:56:44Z",
   "news:https://www.securityweek.com/vendor-key-leak-puts-data-of-238000-denver-health-plan-members-at-risk/": "2026-10-27T14:11:45Z",
