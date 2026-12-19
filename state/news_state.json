@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-19T20:38:08Z"
+  "last_run": "2026-12-19T23:36:58Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/": "2026-10-21T15:59:54Z",
@@ -563,7 +563,6 @@
   "news:https://therecord.media/european-authorities-take-down-stealic-malware-second-time": "2026-11-12T16:46:44Z",
   "news:https://therecord.media/fbi-agent-pleads-guilty-to-stealing-from-nation-state-hackers": "2026-11-06T17:35:57Z",
   "news:https://therecord.media/fbi-blames-tradertraitor-for-binance-hack": "2026-11-02T09:28:55Z",
-  "news:https://therecord.media/fbi-says-safepay-ransomware-gang-among-most-active-600-victims": "2026-10-20T20:55:13Z",
   "news:https://therecord.media/fbi-seizure-csam-virtualine": "2026-10-28T13:25:20Z",
   "news:https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front": "2026-12-19T13:25:14Z",
   "news:https://therecord.media/fcc-bans-devices-huawei-surveillance-chips": "2026-10-23T17:52:52Z",
@@ -842,6 +841,7 @@
   "news:https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": "2026-12-13T16:17:35Z",
   "news:https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/": "2026-11-21T17:40:07Z",
   "news:https://www.bleepingcomputer.com/news/security/fake-crypto-app-on-apple-app-store-linked-to-23k-wallet-theft/": "2026-10-29T20:07:08Z",
+  "news:https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": "2026-12-19T23:36:56Z",
   "news:https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/": "2026-12-05T14:46:35Z",
   "news:https://www.bleepingcomputer.com/news/security/fake-openai-spacex-events-used-to-steal-microsoft-google-accounts/": "2026-11-05T22:15:18Z",
   "news:https://www.bleepingcomputer.com/news/security/fake-security-tools-on-github-push-backdoors-and-infostealers/": "2026-11-06T19:39:40Z",
@@ -983,7 +983,6 @@
   "news:https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/": "2026-11-20T21:22:22Z",
   "news:https://www.bleepingcomputer.com/news/security/php-shares-mitigation-for-new-and-unpatched-rce-vulnerability/": "2026-10-23T15:59:45Z",
   "news:https://www.bleepingcomputer.com/news/security/php-ships-emergency-patches-for-critical-php2shell-flaws/": "2026-10-21T14:57:31Z",
-  "news:https://www.bleepingcomputer.com/news/security/php-warns-admins-of-two-critical-flaws-emergency-patches-coming-tomorrow/": "2026-10-20T21:17:05Z",
   "news:https://www.bleepingcomputer.com/news/security/php2shell-security-flaws-now-sucessfully-exploited-in-the-wild/": "2026-10-26T10:07:35Z",
   "news:https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/": "2026-11-13T09:21:12Z",
   "news:https://www.bleepingcomputer.com/news/security/police-dismantles-gootloader-castlerat-stealc-malware-infrastructure/": "2026-11-12T15:43:46Z",
@@ -1129,7 +1128,6 @@
   "news:https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk": "2026-12-13T02:25:42Z",
   "news:https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation": "2026-12-06T20:44:58Z",
   "news:https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool": "2026-11-19T23:40:55Z",
-  "news:https://www.darkreading.com/cyber-risk/tech-giants-emudhra-certificates-compromised-keys": "2026-10-20T22:16:07Z",
   "news:https://www.darkreading.com/cyber-risk/threat-modeling-4-simple-questions": "2026-10-29T16:15:26Z",
   "news:https://www.darkreading.com/cyber-risk/trust-is-not-what-it-seems-and-fraudsters-are-counting-on-it": "2026-10-23T21:17:03Z",
   "news:https://www.darkreading.com/cyber-risk/what-we-missed-knicks-phishing-test-out-of-bounds": "2026-11-05T21:29:22Z",
