@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-20T02:29:49Z"
+  "last_run": "2026-12-20T08:35:35Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/": "2026-10-21T15:59:54Z",
@@ -45,7 +45,6 @@
   "news:https://thehackernews.com/2026/10/cisa-adds-actively-exploited-gitlab-rce.html": "2026-10-30T08:19:24Z",
   "news:https://thehackernews.com/2026/10/cisa-confirms-active-exploitation-of.html": "2026-10-27T05:56:49Z",
   "news:https://thehackernews.com/2026/10/cisa-flags-two-actively-exploited.html": "2026-10-24T07:53:46Z",
-  "news:https://thehackernews.com/2026/10/cisa-orders-federal-agencies-to-patch.html": "2026-10-21T08:02:50Z",
   "news:https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html": "2026-10-29T11:07:13Z",
   "news:https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html": "2026-10-31T05:59:44Z",
   "news:https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html": "2026-10-28T14:16:45Z",
@@ -68,7 +67,6 @@
   "news:https://thehackernews.com/2026/10/hackers-actively-exploit-highly.html": "2026-10-30T09:14:10Z",
   "news:https://thehackernews.com/2026/10/hackers-breach-enterprise-firewalls-and.html": "2026-10-23T15:00:32Z",
   "news:https://thehackernews.com/2026/10/hackers-exploited-cisco-sd-wan-flaw-to.html": "2026-10-29T09:14:05Z",
-  "news:https://thehackernews.com/2026/10/hackers-hid-vasilek-backdoor-in-vmware.html": "2026-10-21T08:02:47Z",
   "news:https://thehackernews.com/2026/10/hackers-infect-953-online-stores-with.html": "2026-10-26T19:58:40Z",
   "news:https://thehackernews.com/2026/10/hackers-target-critical-oracle-e.html": "2026-10-28T14:16:47Z",
   "news:https://thehackernews.com/2026/10/interpol-arrests-1462-suspects-disrupts.html": "2026-10-22T14:57:54Z",
@@ -95,7 +93,6 @@
   "news:https://thehackernews.com/2026/10/php2shell-attack-roots-25-servers.html": "2026-10-28T17:11:42Z",
   "news:https://thehackernews.com/2026/10/php2shell-exploit-attempts-hit-millions.html": "2026-10-23T08:00:50Z",
   "news:https://thehackernews.com/2026/10/php2shell-exploitation-hits-government.html": "2026-10-25T18:56:50Z",
-  "news:https://thehackernews.com/2026/10/php2shell-two-unpatched-critical-php.html": "2026-10-21T05:54:46Z",
   "news:https://thehackernews.com/2026/10/php2shell-what-actually-protects-you.html": "2026-10-21T11:20:31Z",
   "news:https://thehackernews.com/2026/10/railway-says-intruder-may-have-accessed.html": "2026-10-22T11:20:28Z",
   "news:https://thehackernews.com/2026/10/researcher-reveals-how-logic-bugs-alone.html": "2026-10-28T18:04:27Z",
@@ -105,7 +102,6 @@
   "news:https://thehackernews.com/2026/10/russian-linked-hackers-used-new-mesh.html": "2026-10-23T11:56:05Z",
   "news:https://thehackernews.com/2026/10/shinyhunters-exploited-oracle.html": "2026-10-28T07:27:54Z",
   "news:https://thehackernews.com/2026/10/someone-tried-to-exploit-php2shell-4.html": "2026-10-22T09:59:00Z",
-  "news:https://thehackernews.com/2026/10/state-bank-of-india-confirms-data-leak.html": "2026-10-21T08:02:52Z",
   "news:https://thehackernews.com/2026/10/syrian-hacker-behind-fake-tweet-that.html": "2026-10-30T13:23:36Z",
   "news:https://thehackernews.com/2026/10/tailscale-patches-ssh-flaws-that-could.html": "2026-10-28T07:27:56Z",
   "news:https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html": "2026-10-30T17:05:24Z",
@@ -1310,7 +1306,6 @@
   "news:https://www.securityweek.com/6-billion-binance-hack-bears-hallmarks-of-north-koreas-tradertraitor/": "2026-10-30T09:14:12Z",
   "news:https://www.securityweek.com/953-online-stores-infected-in-long-lasting-malware-campaign/": "2026-10-26T13:41:34Z",
   "news:https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/": "2026-12-18T07:24:49Z",
-  "news:https://www.securityweek.com/accenture-dragos-sans-launch-10m-initiative-to-defend-small-us-utilities/": "2026-10-21T04:56:38Z",
   "news:https://www.securityweek.com/access-dental-management-data-breach-impacts-over-340000/": "2026-11-18T09:19:27Z",
   "news:https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/": "2026-12-06T03:20:48Z",
   "news:https://www.securityweek.com/adobe-patches-110-vulnerabilities-across-9-products/": "2026-11-10T18:28:53Z",
@@ -1449,7 +1444,6 @@
   "news:https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/": "2026-11-28T14:22:44Z",
   "news:https://www.securityweek.com/hhs-filing-puts-irhythm-data-breach-toll-at-8-2-million/": "2026-10-29T09:14:08Z",
   "news:https://www.securityweek.com/high-severity-flaws-exploited-in-three-days-as-ransomware-dominates-q3-rapid7/": "2026-10-21T15:22:00Z",
-  "news:https://www.securityweek.com/hijacked-developer-account-used-to-plant-stealer-in-ovhcloud-cli/": "2026-10-21T06:17:19Z",
   "news:https://www.securityweek.com/how-secure-are-us-elections-voting-machine-risks-and-the-growing-threat-of-ai/": "2026-10-29T15:16:31Z",
   "news:https://www.securityweek.com/hpe-patches-dozens-of-critical-flaws-in-networking-products/": "2026-10-27T14:11:39Z",
   "news:https://www.securityweek.com/ibm-aspera-faspex-signalwire-freeswitch-vulnerabilities-exploited-in-attacks/": "2026-11-10T10:41:26Z",
@@ -1542,7 +1536,6 @@
   "news:https://www.securityweek.com/php2shell-exploitation-moves-from-probes-to-working-shells/": "2026-10-26T13:41:36Z",
   "news:https://www.securityweek.com/php2shell-exploitation-started-days-before-patches/": "2026-10-22T09:59:09Z",
   "news:https://www.securityweek.com/php2shell-exploited-in-destructive-check-point-gateway-attacks/": "2026-11-13T08:04:04Z",
-  "news:https://www.securityweek.com/php2shell-mass-exploitation-looms-for-leaked-critical-php-flaws/": "2026-10-21T07:13:07Z",
   "news:https://www.securityweek.com/php2shell-patches-land-as-first-exploitation-attempts-hit-sensors/": "2026-10-21T16:58:16Z",
   "news:https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path/": "2026-11-24T11:09:48Z",
   "news:https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/": "2026-11-26T15:29:42Z",
