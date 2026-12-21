@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-21T01:23:07Z"
+  "last_run": "2026-12-21T07:26:28Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/": "2026-11-19T00:33:58Z",
@@ -36,7 +36,6 @@
   "news:https://thehackernews.com/2026/10/brotli-decoder-flaw-behind-nodejs-rce.html": "2026-10-24T10:51:46Z",
   "news:https://thehackernews.com/2026/10/chainalysis-confirms-intrusion-into.html": "2026-10-31T12:26:12Z",
   "news:https://thehackernews.com/2026/10/china-linked-hackers-exploited-vmware.html": "2026-10-29T07:28:54Z",
-  "news:https://thehackernews.com/2026/10/china-linked-hackers-use-artex-ai.html": "2026-10-22T05:22:31Z",
   "news:https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html": "2026-10-30T18:31:33Z",
   "news:https://thehackernews.com/2026/10/cisa-adds-actively-exploited-gitlab-rce.html": "2026-10-30T08:19:24Z",
   "news:https://thehackernews.com/2026/10/cisa-confirms-active-exploitation-of.html": "2026-10-27T05:56:49Z",
@@ -782,6 +781,7 @@
   "news:https://www.bleepingcomputer.com/news/security/critical-http2shell-brotli-vulnerability-triggers-emergency-patches/": "2026-10-26T17:06:25Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/": "2026-11-19T00:33:56Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/": "2026-12-06T20:44:58Z",
+  "news:https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": "2026-12-21T07:26:26Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/": "2026-10-30T21:56:53Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/": "2026-11-20T21:22:12Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/": "2026-12-05T05:54:12Z",
@@ -1173,7 +1173,6 @@
   "news:https://www.darkreading.com/cybersecurity-operations/securitydatapipeline-com-launches-as-a-new-educational-resource-for-the-ai-era": "2026-11-05T17:44:32Z",
   "news:https://www.darkreading.com/cybersecurity-operations/test-takers-ai-exam-security-catch-up": "2026-11-13T14:39:18Z",
   "news:https://www.darkreading.com/cybersecurity-operations/third-serengeti-sweep-1400-arrests-investigations-mature": "2026-10-28T06:02:22Z",
-  "news:https://www.darkreading.com/cybersecurity-operations/uae-transitions-50-government-services-agentic-ai": "2026-10-22T05:22:33Z",
   "news:https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting": "2026-12-05T05:54:14Z",
   "news:https://www.darkreading.com/cybersecurity-operations/uk-tech-sovereignty-ai-policy": "2026-11-06T22:01:39Z",
   "news:https://www.darkreading.com/cybersecurity-operations/uk-warns-critical-infrastructure-grave-risk": "2026-11-06T09:48:19Z",
