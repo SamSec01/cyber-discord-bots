@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-23T17:39:06Z"
+  "last_run": "2026-12-23T22:20:19Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/": "2026-11-19T00:33:58Z",
@@ -388,6 +388,7 @@
   "news:https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html": "2026-12-18T14:07:58Z",
   "news:https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": "2026-12-23T10:36:06Z",
   "news:https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html": "2026-12-13T16:17:35Z",
+  "news:https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": "2026-12-23T22:20:11Z",
   "news:https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/hackers-breach-julia-programming.html": "2026-12-17T19:12:21Z",
   "news:https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html": "2026-12-18T01:50:13Z",
@@ -488,6 +489,7 @@
   "news:https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": "2026-12-22T23:23:17Z",
   "news:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": "2026-12-08T22:29:43Z",
+  "news:https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": "2026-12-23T22:20:13Z",
   "news:https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": "2026-12-09T06:57:15Z",
   "news:https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": "2026-12-03T12:44:19Z",
   "news:https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html": "2026-12-18T07:25:02Z",
@@ -879,6 +881,7 @@
   "news:https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/": "2026-11-26T23:56:53Z",
   "news:https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/": "2026-11-18T18:14:39Z",
   "news:https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/": "2026-12-17T07:26:21Z",
+  "news:https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/": "2026-12-23T22:20:06Z",
   "news:https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": "2026-11-30T23:29:02Z",
   "news:https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/": "2026-11-08T15:57:10Z",
   "news:https://www.bleepingcomputer.com/news/security/ivanti-patches-two-more-connect-secure-zero-days-chained-in-attacks/": "2026-11-02T10:27:21Z",
@@ -894,6 +897,7 @@
   "news:https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/": "2026-11-11T16:53:19Z",
   "news:https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/": "2026-10-30T15:14:55Z",
   "news:https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/": "2026-11-28T21:49:05Z",
+  "news:https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/": "2026-12-23T22:20:15Z",
   "news:https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/": "2026-11-25T14:41:52Z",
   "news:https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": "2026-12-05T22:03:17Z",
   "news:https://www.bleepingcomputer.com/news/security/metamask-says-recent-attack-didnt-affect-wallet-infrastructure/": "2026-11-06T09:48:22Z",
@@ -1087,6 +1091,7 @@
   "news:https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews": "2026-12-22T18:23:04Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall": "2026-12-18T22:55:28Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes": "2026-11-24T11:09:59Z",
+  "news:https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted": "2026-12-23T22:20:04Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/anthropic-phishing-emails-bypass-security-tools": "2026-10-29T22:03:22Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa": "2026-12-03T12:44:28Z",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/artex-ai-pen-test-tool-hackers-weapon": "2026-11-10T22:02:03Z",
@@ -1189,6 +1194,7 @@
   "news:https://www.darkreading.com/identity-access-management-security/beyond-phishing-resistant-yubico-identity-verification-gap": "2026-11-04T13:35:10Z",
   "news:https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures": "2026-12-08T22:29:50Z",
   "news:https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control": "2026-12-22T11:51:30Z",
+  "news:https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations": "2026-12-23T22:20:02Z",
   "news:https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs": "2026-12-02T10:10:18Z",
   "news:https://www.darkreading.com/mobile-security/apt29-watering-holes-target-mobile-users": "2026-11-05T20:32:15Z",
   "news:https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai": "2026-11-13T23:10:39Z",
@@ -1328,6 +1334,7 @@
   "news:https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/": "2026-12-19T07:06:17Z",
   "news:https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/": "2026-12-08T00:51:28Z",
   "news:https://www.securityweek.com/critical-red-hat-quay-vulnerability-could-expose-private-container-images/": "2026-11-12T10:24:45Z",
+  "news:https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/": "2026-12-23T22:20:08Z",
   "news:https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/": "2026-12-17T07:26:23Z",
   "news:https://www.securityweek.com/critical-xen-orchestra-flaws-exploited-in-attacks/": "2026-11-11T16:53:17Z",
   "news:https://www.securityweek.com/crowdstrike-reportedly-paying-495-million-for-ai-security-firms-fiddler-dreadnode/": "2026-11-03T14:41:16Z",
@@ -1546,6 +1553,7 @@
   "news:https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/": "2026-11-26T23:56:44Z",
   "news:https://www.securityweek.com/vendor-key-leak-puts-data-of-238000-denver-health-plan-members-at-risk/": "2026-10-27T14:11:45Z",
   "news:https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/": "2026-11-25T23:23:25Z",
+  "news:https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/": "2026-12-23T22:20:17Z",
   "news:https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/": "2026-11-21T22:29:38Z",
   "news:https://www.securityweek.com/when-risk-becomes-personal-what-security-leaders-can-learn-from-a-cancer-diagnosis/": "2026-10-29T17:15:07Z",
   "news:https://www.securityweek.com/whitematter-raises-20-million-in-series-a-funding/": "2026-11-10T15:30:46Z",
