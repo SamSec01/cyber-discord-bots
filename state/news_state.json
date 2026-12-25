@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-24T21:42:39Z"
+  "last_run": "2026-12-25T01:57:31Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/": "2026-11-19T00:33:58Z",
@@ -333,6 +333,7 @@
   "news:https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": "2026-12-03T12:44:12Z",
   "news:https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": "2026-12-06T03:20:45Z",
   "news:https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": "2026-12-24T09:33:28Z",
+  "news:https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": "2026-12-25T01:57:21Z",
   "news:https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": "2026-12-15T02:54:14Z",
   "news:https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html": "2026-12-21T23:27:50Z",
   "news:https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": "2026-12-11T20:14:30Z",
@@ -436,6 +437,7 @@
   "news:https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html": "2026-12-22T23:23:10Z",
   "news:https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": "2026-12-11T03:39:35Z",
   "news:https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html": "2026-12-13T02:25:42Z",
+  "news:https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": "2026-12-25T01:57:16Z",
   "news:https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": "2026-12-15T02:54:12Z",
   "news:https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html": "2026-12-21T23:27:52Z",
   "news:https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": "2026-12-14T06:35:01Z",
@@ -470,6 +472,7 @@
   "news:https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html": "2026-12-22T11:51:42Z",
   "news:https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": "2026-12-11T03:39:51Z",
   "news:https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": "2026-12-15T22:16:23Z",
+  "news:https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": "2026-12-25T01:57:23Z",
   "news:https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": "2026-12-11T20:14:20Z",
   "news:https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html": "2026-12-24T02:49:03Z",
   "news:https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html": "2026-12-16T19:42:00Z",
@@ -627,6 +630,7 @@
   "news:https://therecord.media/serbia-election-spyware-vucic": "2026-10-26T17:58:46Z",
   "news:https://therecord.media/shipping-giant-maersk-says-recent-incident-affected-legacy-system": "2026-11-12T18:37:24Z",
   "news:https://therecord.media/social-media-giants-sue-california-over-social-media-law": "2026-11-05T21:29:20Z",
+  "news:https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits": "2026-12-25T01:57:25Z",
   "news:https://therecord.media/spyware-cyber-crime-iverify": "2026-11-10T16:35:03Z",
   "news:https://therecord.media/stolen-binance-crypto-recovered-doj-facestealer-disrupted": "2026-11-12T22:29:43Z",
   "news:https://therecord.media/syrian-electronic-army-hacker-sentenced-three-years": "2026-10-30T15:14:53Z",
@@ -786,6 +790,7 @@
   "news:https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/": "2026-12-06T20:44:58Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": "2026-12-21T07:26:26Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/": "2026-10-30T21:56:53Z",
+  "news:https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": "2026-12-25T01:57:27Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/": "2026-11-20T21:22:12Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/": "2026-12-05T05:54:12Z",
   "news:https://www.bleepingcomputer.com/news/security/critical-xen-orchestra-auth-bypass-flaw-exploited-to-hijack-vm-servers/": "2026-11-10T16:35:14Z",
@@ -921,6 +926,7 @@
   "news:https://www.bleepingcomputer.com/news/security/metamask-says-recent-attack-didnt-affect-wallet-infrastructure/": "2026-11-06T09:48:22Z",
   "news:https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/": "2026-11-24T21:23:13Z",
   "news:https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/": "2026-11-22T17:55:48Z",
+  "news:https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/": "2026-12-25T01:57:29Z",
   "news:https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": "2026-12-07T11:49:29Z",
   "news:https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/": "2026-11-19T23:40:42Z",
   "news:https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": "2026-12-07T02:08:24Z",
@@ -1494,6 +1500,7 @@
   "news:https://www.securityweek.com/north-korea-launches-missiles-toward-the-sea-as-pyongyang-protests-against-us-claims-on-binance-hack/": "2026-11-04T10:28:33Z",
   "news:https://www.securityweek.com/northstar-security-exits-stealth-with-7m-to-expose-toxic-risk-combinations/": "2026-11-01T11:24:41Z",
   "news:https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/": "2026-11-12T11:22:46Z",
+  "news:https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/": "2026-12-25T01:57:14Z",
   "news:https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/": "2026-12-21T17:00:07Z",
   "news:https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/": "2026-12-08T00:51:25Z",
   "news:https://www.securityweek.com/openai-finds-gpt-6-astra-quietly-holding-back-on-internal-red-teaming-exploit-tasks/": "2026-11-05T10:26:30Z",
@@ -1509,6 +1516,7 @@
   "news:https://www.securityweek.com/over-a-dozen-organizations-hit-in-qubole-supply-chain-attack/": "2026-11-10T13:56:25Z",
   "news:https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/": "2026-12-13T16:17:35Z",
   "news:https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/": "2026-12-19T07:06:22Z",
+  "news:https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/": "2026-12-25T01:57:18Z",
   "news:https://www.securityweek.com/passkeys-are-better-than-passwords-but-they-are-not-enough/": "2026-10-30T14:18:25Z",
   "news:https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/": "2026-12-02T10:10:07Z",
   "news:https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/": "2026-11-25T04:22:40Z",
