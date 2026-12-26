@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-25T20:57:48Z"
+  "last_run": "2026-12-26T00:47:00Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/": "2026-11-19T00:33:58Z",
@@ -418,6 +418,7 @@
   "news:https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html": "2026-12-11T03:39:39Z",
   "news:https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html": "2026-12-15T02:54:23Z",
   "news:https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html": "2026-12-13T16:17:35Z",
+  "news:https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": "2026-12-26T00:46:58Z",
   "news:https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html": "2026-12-21T23:27:44Z",
   "news:https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": "2026-12-04T17:11:12Z",
   "news:https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": "2026-12-10T10:02:28Z",
@@ -634,7 +635,6 @@
   "news:https://therecord.media/stolen-binance-crypto-recovered-doj-facestealer-disrupted": "2026-11-12T22:29:43Z",
   "news:https://therecord.media/syrian-electronic-army-hacker-sentenced-three-years": "2026-10-30T15:14:53Z",
   "news:https://therecord.media/texas-cyberattack-environmental-outage": "2026-12-06T12:15:57Z",
-  "news:https://therecord.media/texas-sues-openai-deceiving-customers": "2026-10-26T21:23:25Z",
   "news:https://therecord.media/tsmc-confirms-employee-data-breach-cloud-provider": "2026-11-13T15:32:14Z",
   "news:https://therecord.media/uk-budget-proposal-software-companies-liable-cyber-breaches": "2026-10-28T16:13:06Z",
   "news:https://therecord.media/uk-department-work-pensions-cyber-incident": "2026-11-28T05:06:01Z",
@@ -662,7 +662,6 @@
   "news:https://www.bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges/": "2026-11-10T23:01:52Z",
   "news:https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/": "2026-11-16T18:58:32Z",
   "news:https://www.bleepingcomputer.com/news/artificial-intelligence/openai-doubles-chatgpt-pro-usage-limits-after-backlash-over-planned-50-percent-cut/": "2026-10-29T23:56:45Z",
-  "news:https://www.bleepingcomputer.com/news/artificial-intelligence/openai-launches-gpt-61-terra-with-3x-faster-ai-agents-50-percent-lower-pricing/": "2026-10-26T20:58:37Z",
   "news:https://www.bleepingcomputer.com/news/artificial-intelligence/openai-says-its-doubling-pro-usage-limits-and-bringing-work-features-to-chat/": "2026-11-01T14:02:26Z",
   "news:https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/": "2026-11-28T05:05:56Z",
   "news:https://www.bleepingcomputer.com/news/artificial-intelligence/openais-gpt-61-terra-is-safer-overall-but-shows-more-destructive-action-flags-in-tests/": "2026-10-27T22:55:13Z",
@@ -832,7 +831,6 @@
   "news:https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack/": "2026-11-10T07:57:37Z",
   "news:https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/": "2026-11-20T21:22:14Z",
   "news:https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/": "2026-12-13T16:17:42Z",
-  "news:https://www.bleepingcomputer.com/news/security/former-pentester-used-artex-ai-to-steal-82-million-data-records/": "2026-10-26T21:23:27Z",
   "news:https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/": "2026-12-09T06:57:13Z",
   "news:https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/": "2026-11-09T19:21:38Z",
   "news:https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": "2026-12-19T17:44:19Z",
@@ -1022,7 +1020,6 @@
   "news:https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/": "2026-11-03T14:41:11Z",
   "news:https://www.bleepingcomputer.com/news/security/ukraine-dismantles-crypto-scam-network-that-stole-43-million/": "2026-11-09T12:44:56Z",
   "news:https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/": "2026-11-20T04:29:39Z",
-  "news:https://www.bleepingcomputer.com/news/security/university-of-copenhagen-data-breach-exposes-data-of-525-000-people/": "2026-10-26T22:57:53Z",
   "news:https://www.bleepingcomputer.com/news/security/unm-health-ransomware-attack-disrupts-patient-care-surgeries/": "2026-10-27T22:24:25Z",
   "news:https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/": "2026-11-29T02:43:07Z",
   "news:https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": "2026-12-13T16:17:45Z",
@@ -1066,7 +1063,6 @@
   "news:https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months": "2026-12-10T10:02:14Z",
   "news:https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist": "2026-12-13T16:17:49Z",
   "news:https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval": "2026-11-18T18:14:37Z",
-  "news:https://www.darkreading.com/application-security/in-the-wild-attack-ai-agents-trust-markdown": "2026-10-26T21:23:22Z",
   "news:https://www.darkreading.com/application-security/microsoft-rce-bug-windows-paint-confusion": "2026-11-09T22:06:38Z",
   "news:https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell": "2026-12-02T10:10:11Z",
   "news:https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza": "2026-12-24T16:53:31Z",
@@ -1153,7 +1149,6 @@
   "news:https://www.darkreading.com/cybersecurity-analytics/cyber-vulnerabilities-besiege-italy-italian": "2026-10-30T16:09:15Z",
   "news:https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement": "2026-12-22T18:23:11Z",
   "news:https://www.darkreading.com/cybersecurity-careers/checkmarx-appoints-kobi-sivilya-chief-information-security-officer": "2026-11-10T21:08:34Z",
-  "news:https://www.darkreading.com/cybersecurity-careers/risks-rewards-ai-redefining-ciso-role": "2026-10-26T22:18:43Z",
   "news:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk": "2026-12-08T22:29:48Z",
   "news:https://www.darkreading.com/cybersecurity-operations/ai-kill-off-cybersecurity-pros-skills": "2026-10-27T19:09:29Z",
   "news:https://www.darkreading.com/cybersecurity-operations/ai-root-hospital-corridors-raised-security-stakes": "2026-10-29T14:21:28Z",
