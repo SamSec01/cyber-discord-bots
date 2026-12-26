@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-26T18:29:49Z"
+  "last_run": "2026-12-26T22:14:51Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/": "2026-11-19T00:33:58Z",
@@ -33,7 +33,6 @@
   "news:https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html": "2026-10-29T11:07:13Z",
   "news:https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html": "2026-10-31T05:59:44Z",
   "news:https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html": "2026-10-28T14:16:45Z",
-  "news:https://thehackernews.com/2026/10/cyberstrikeai-uses-44-ai-agents-to.html": "2026-10-27T19:09:34Z",
   "news:https://thehackernews.com/2026/10/fake-chatgpt-and-claude-apps-abuse.html": "2026-10-29T16:15:24Z",
   "news:https://thehackernews.com/2026/10/fbi-seizes-virtualine-domain-over.html": "2026-10-28T09:12:03Z",
   "news:https://thehackernews.com/2026/10/github-launches-npm-firewall-to-block.html": "2026-10-29T11:07:09Z",
@@ -573,7 +572,6 @@
   "news:https://therecord.media/japan-education-ministry-cyberattack": "2026-11-28T21:49:03Z",
   "news:https://therecord.media/kazakhstan-hackers-central-asia": "2026-11-12T13:40:39Z",
   "news:https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted": "2026-12-22T04:01:42Z",
-  "news:https://therecord.media/malaysian-national-indicted-after-scam-centers-raid-madagascar": "2026-10-27T19:57:50Z",
   "news:https://therecord.media/medical-services-company-settles-with-4-state-ags": "2026-11-06T19:39:44Z",
   "news:https://therecord.media/mercado-bitcoin-brazil-cryptocurrency-heist": "2026-11-02T22:05:27Z",
   "news:https://therecord.media/michael-losapio-cisa-director-nomination": "2026-11-10T14:39:57Z",
@@ -582,7 +580,6 @@
   "news:https://therecord.media/moneygram-new-york-state-5-million-settlement": "2026-12-24T21:42:32Z",
   "news:https://therecord.media/nasem-report-rejects-idea-cyber-force": "2026-12-14T06:34:57Z",
   "news:https://therecord.media/nato-issues-and-withdraws-guidance-over-russian-taxi-app": "2026-11-13T11:17:40Z",
-  "news:https://therecord.media/nefilim-hive-ransomware-operator-70-months-prison": "2026-10-27T20:58:50Z",
   "news:https://therecord.media/new-mexico-cyberattack-hospital": "2026-10-29T14:21:33Z",
   "news:https://therecord.media/north-korea-russia-sanctions": "2026-10-28T18:04:31Z",
   "news:https://therecord.media/noyb-sues-scale-ai-for-worker-surveillance": "2026-10-28T19:17:05Z",
@@ -676,7 +673,6 @@
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-sql-server-performance-issues/": "2026-11-12T12:16:54Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": "2026-12-15T02:54:16Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5131096-extended-security-update/": "2026-11-10T20:12:36Z",
-  "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-oob-updates-to-distrust-emudhra-certificates/": "2026-10-27T19:09:32Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-reminds-entra-id-admins-to-migrate-users-to-passkeys/": "2026-10-28T15:14:40Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/": "2026-11-28T21:48:57Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage/": "2026-11-17T10:52:32Z",
@@ -852,7 +848,6 @@
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/": "2026-11-22T22:53:49Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/": "2026-11-09T16:26:42Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-trusted-aws-access-to-breach-multiple-cloud-environments/": "2026-11-10T20:12:34Z",
-  "news:https://www.bleepingcomputer.com/news/security/hackers-hijack-convertr-analytics-script-to-steal-payment-card-data/": "2026-10-27T20:58:53Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-hijack-cpguard-autoupdate-to-deploy-backdoor-steal-data/": "2026-11-03T23:06:07Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/": "2026-11-26T15:29:40Z",
   "news:https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": "2026-12-18T14:08:08Z",
@@ -1054,11 +1049,9 @@
   "news:https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one": "2026-12-18T22:55:26Z",
   "news:https://www.darkreading.com/cloud-security/attackers-hello-scale-cloud-attack": "2026-11-11T21:15:48Z",
   "news:https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent": "2026-12-05T14:46:33Z",
-  "news:https://www.darkreading.com/cloud-security/email-bombing-external-teams-chats-repeatable-access-path": "2026-10-27T21:24:59Z",
   "news:https://www.darkreading.com/cloud-security/llmjacking-thriving-cybercriminal-enterprise": "2026-11-03T16:37:58Z",
   "news:https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026": "2026-12-02T10:10:09Z",
   "news:https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents": "2026-12-02T10:10:20Z",
-  "news:https://www.darkreading.com/cyber-risk/3-frameworks-cisos-ai-liability": "2026-10-27T21:56:10Z",
   "news:https://www.darkreading.com/cyber-risk/9-cyber-awareness-tips-todays-maze-threats": "2026-11-03T16:38:00Z",
   "news:https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain": "2026-12-17T01:09:49Z",
   "news:https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github": "2026-11-10T19:25:57Z",
@@ -1132,7 +1125,6 @@
   "news:https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement": "2026-12-22T18:23:11Z",
   "news:https://www.darkreading.com/cybersecurity-careers/checkmarx-appoints-kobi-sivilya-chief-information-security-officer": "2026-11-10T21:08:34Z",
   "news:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk": "2026-12-08T22:29:48Z",
-  "news:https://www.darkreading.com/cybersecurity-operations/ai-kill-off-cybersecurity-pros-skills": "2026-10-27T19:09:29Z",
   "news:https://www.darkreading.com/cybersecurity-operations/ai-root-hospital-corridors-raised-security-stakes": "2026-10-29T14:21:28Z",
   "news:https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors": "2026-11-24T21:23:08Z",
   "news:https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool": "2026-12-03T12:44:21Z",
