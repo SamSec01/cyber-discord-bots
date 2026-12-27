@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-26T22:14:51Z"
+  "last_run": "2026-12-27T01:43:31Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/": "2026-11-19T00:33:58Z",
@@ -646,7 +646,6 @@
   "news:https://www.bleepingcomputer.com/news/artificial-intelligence/openai-doubles-chatgpt-pro-usage-limits-after-backlash-over-planned-50-percent-cut/": "2026-10-29T23:56:45Z",
   "news:https://www.bleepingcomputer.com/news/artificial-intelligence/openai-says-its-doubling-pro-usage-limits-and-bringing-work-features-to-chat/": "2026-11-01T14:02:26Z",
   "news:https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/": "2026-11-28T05:05:56Z",
-  "news:https://www.bleepingcomputer.com/news/artificial-intelligence/openais-gpt-61-terra-is-safer-overall-but-shows-more-destructive-action-flags-in-tests/": "2026-10-27T22:55:13Z",
   "news:https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/": "2026-11-13T19:39:53Z",
   "news:https://www.bleepingcomputer.com/news/google/google-adds-new-250-000-cloud-vrp-reward-for-root-in-cloud-bugs/": "2026-11-03T12:41:29Z",
   "news:https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/": "2026-11-18T18:14:46Z",
@@ -882,7 +881,6 @@
   "news:https://www.bleepingcomputer.com/news/security/japan-airlines-suffers-third-party-data-breach-exposing-passenger-info/": "2026-10-29T23:00:39Z",
   "news:https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/": "2026-11-19T00:33:47Z",
   "news:https://www.bleepingcomputer.com/news/security/japanese-furniture-giant-nitori-says-hackers-stole-376m-customer-records/": "2026-11-10T21:08:36Z",
-  "news:https://www.bleepingcomputer.com/news/security/japans-gmo-urges-customers-to-shut-down-pcs-amid-ransomware-threat/": "2026-10-27T23:52:11Z",
   "news:https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": "2026-12-26T18:29:43Z",
   "news:https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": "2026-12-25T08:23:52Z",
   "news:https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": "2026-12-19T20:38:06Z",
@@ -999,7 +997,6 @@
   "news:https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/": "2026-11-03T14:41:11Z",
   "news:https://www.bleepingcomputer.com/news/security/ukraine-dismantles-crypto-scam-network-that-stole-43-million/": "2026-11-09T12:44:56Z",
   "news:https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/": "2026-11-20T04:29:39Z",
-  "news:https://www.bleepingcomputer.com/news/security/unm-health-ransomware-attack-disrupts-patient-care-surgeries/": "2026-10-27T22:24:25Z",
   "news:https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/": "2026-11-29T02:43:07Z",
   "news:https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": "2026-12-13T16:17:45Z",
   "news:https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/": "2026-11-29T02:43:00Z",
@@ -1075,7 +1072,6 @@
   "news:https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering": "2026-11-21T10:20:16Z",
   "news:https://www.darkreading.com/cyber-risk/rethinking-cybersecurity-awareness-ai-era": "2026-10-29T23:00:36Z",
   "news:https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem": "2026-11-26T05:13:36Z",
-  "news:https://www.darkreading.com/cyber-risk/sboms-alone-scope-supply-chain-attack": "2026-10-27T22:24:22Z",
   "news:https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk": "2026-12-13T02:25:42Z",
   "news:https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation": "2026-12-06T20:44:58Z",
   "news:https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool": "2026-11-19T23:40:55Z",
