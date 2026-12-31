@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-30T21:29:52Z"
+  "last_run": "2026-12-31T01:50:25Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/": "2026-11-19T00:33:58Z",
@@ -409,6 +409,7 @@
   "news:https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": "2026-12-23T17:38:50Z",
   "news:https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": "2026-12-04T08:12:39Z",
   "news:https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html": "2026-12-17T22:55:17Z",
+  "news:https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html": "2026-12-31T01:50:17Z",
   "news:https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": "2026-12-07T11:49:18Z",
   "news:https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html": "2026-12-17T19:12:16Z",
   "news:https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": "2026-12-03T12:44:12Z",
@@ -619,6 +620,7 @@
   "news:https://www.bleepingcomputer.com/news/google/google-adds-new-250-000-cloud-vrp-reward-for-root-in-cloud-bugs/": "2026-11-03T12:41:29Z",
   "news:https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/": "2026-11-18T18:14:46Z",
   "news:https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": "2026-12-23T17:38:57Z",
+  "news:https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/": "2026-12-31T01:50:23Z",
   "news:https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/": "2026-11-16T18:58:28Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide/": "2026-11-12T20:35:22Z",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security/": "2026-11-19T08:02:35Z",
@@ -720,6 +722,7 @@
   "news:https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/": "2026-11-20T04:29:35Z",
   "news:https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/": "2026-12-26T18:29:45Z",
   "news:https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/": "2026-12-22T04:01:49Z",
+  "news:https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/": "2026-12-31T01:50:15Z",
   "news:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": "2026-11-29T11:06:04Z",
   "news:https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/": "2026-11-30T23:28:51Z",
   "news:https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/": "2026-11-18T01:44:15Z",
@@ -868,6 +871,7 @@
   "news:https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": "2026-12-21T23:27:54Z",
   "news:https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/": "2026-11-29T19:26:58Z",
   "news:https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/": "2026-11-29T02:43:09Z",
+  "news:https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/": "2026-12-31T01:50:05Z",
   "news:https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": "2026-12-18T01:50:22Z",
   "news:https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/": "2026-11-25T23:23:34Z",
   "news:https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/": "2026-11-12T20:35:17Z",
@@ -1186,6 +1190,7 @@
   "news:https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography": "2026-12-04T08:12:35Z",
   "news:https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences": "2026-11-11T11:42:06Z",
   "news:https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research": "2026-12-03T12:44:12Z",
+  "news:https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration": "2026-12-31T01:50:20Z",
   "news:https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion": "2026-11-03T00:40:46Z",
   "news:https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/": "2026-11-25T04:22:47Z",
   "news:https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/": "2026-12-17T14:30:17Z",
@@ -1253,6 +1258,7 @@
   "news:https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/": "2026-12-18T07:24:47Z",
   "news:https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/": "2026-12-21T16:59:55Z",
   "news:https://www.securityweek.com/corma-receives-125-million-to-train-foundation-models-for-defensive-cybersecurity/": "2026-11-18T09:19:25Z",
+  "news:https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/": "2026-12-31T01:50:08Z",
   "news:https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/": "2026-11-27T23:47:22Z",
   "news:https://www.securityweek.com/critical-node-red-flaw-exploited-in-attacks/": "2026-11-03T12:41:32Z",
   "news:https://www.securityweek.com/critical-perforce-puppet-rce-exploited-in-attacks/": "2026-11-19T08:02:39Z",
@@ -1389,6 +1395,7 @@
   "news:https://www.securityweek.com/openssh-rushes-patches-for-sshole-authentication-bypass/": "2026-11-06T12:42:01Z",
   "news:https://www.securityweek.com/optimizely-vulnerability-exploited-to-serve-malware-on-major-websites/": "2026-11-18T01:44:17Z",
   "news:https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/": "2026-12-17T19:12:10Z",
+  "news:https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/": "2026-12-31T01:50:13Z",
   "news:https://www.securityweek.com/over-100-european-stores-hit-as-supermarket-fridge-attacks-resume/": "2026-11-03T07:57:18Z",
   "news:https://www.securityweek.com/over-a-dozen-organizations-hit-in-qubole-supply-chain-attack/": "2026-11-10T13:56:25Z",
   "news:https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/": "2026-12-13T16:17:35Z",
@@ -1459,6 +1466,7 @@
   "news:https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/": "2026-12-23T22:20:17Z",
   "news:https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/": "2026-11-21T22:29:38Z",
   "news:https://www.securityweek.com/whitematter-raises-20-million-in-series-a-funding/": "2026-11-10T15:30:46Z",
+  "news:https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/": "2026-12-31T01:50:10Z",
   "news:https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/": "2026-12-13T16:17:35Z",
   "news:https://www.securityweek.com/zyxel-switch-hacks-blamed-on-patched-flaw-actually-exploited-a-zero-day/": "2026-11-05T11:22:15Z"
  }
