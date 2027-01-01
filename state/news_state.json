@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2026-12-31T22:21:32Z"
+  "last_run": "2027-01-01T02:56:56Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/": "2026-11-19T00:33:58Z",
@@ -491,6 +491,7 @@
   "news:https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html": "2026-12-24T02:49:10Z",
   "news:https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html": "2026-12-15T22:16:19Z",
   "news:https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html": "2026-12-21T23:27:41Z",
+  "news:https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": "2027-01-01T02:56:52Z",
   "news:https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": "2026-12-31T16:50:29Z",
   "news:https://therecord.media/ai-company-fireworks-says-hackers-stole-data-in-oct-attacks": "2026-11-10T16:35:11Z",
   "news:https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us": "2026-12-24T09:33:25Z",
@@ -511,6 +512,7 @@
   "news:https://therecord.media/british-brands-report-wave-of-christmas-breaches": "2026-12-19T07:06:13Z",
   "news:https://therecord.media/british-businesses-caught-in-europe-wide-supermarket-fridge-attacks": "2026-11-03T18:30:08Z",
   "news:https://therecord.media/british-tax-agency-hacked-and-never-told-victims": "2026-12-19T17:44:03Z",
+  "news:https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom": "2027-01-01T02:56:47Z",
   "news:https://therecord.media/canadian-nationals-accused-us-education-hacks-cryptomining": "2026-11-04T19:44:44Z",
   "news:https://therecord.media/ceo-spoofing-scammers-charged": "2026-11-06T14:43:28Z",
   "news:https://therecord.media/chainalysis-all-users-hit-by-agentic-cyberattack": "2026-11-05T10:26:23Z",
@@ -543,6 +545,7 @@
   "news:https://therecord.media/france-blames-iran-for-fridge-cyberattacks": "2026-11-09T19:21:40Z",
   "news:https://therecord.media/france-cyberattack-blood-refrigeration": "2026-11-04T14:44:39Z",
   "news:https://therecord.media/france-cyberattack-ransomware-anubis": "2026-12-28T21:13:33Z",
+  "news:https://therecord.media/france-cyberattacks-website-offline": "2027-01-01T02:56:42Z",
   "news:https://therecord.media/french-bank-confirms-cyber-heist": "2026-11-04T19:44:39Z",
   "news:https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children": "2026-12-23T17:38:55Z",
   "news:https://therecord.media/german-officials-among-apple-spyware-warning-recipients": "2026-11-03T19:24:13Z",
@@ -598,6 +601,7 @@
   "news:https://therecord.media/slovakia-cyberattack-government-office": "2026-12-31T08:41:12Z",
   "news:https://therecord.media/social-media-giants-sue-california-over-social-media-law": "2026-11-05T21:29:20Z",
   "news:https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits": "2026-12-25T01:57:25Z",
+  "news:https://therecord.media/spain-football-rfef-cyberattack": "2027-01-01T02:56:38Z",
   "news:https://therecord.media/spyware-cyber-crime-iverify": "2026-11-10T16:35:03Z",
   "news:https://therecord.media/starlink-hack-vienna-students": "2026-12-30T15:21:35Z",
   "news:https://therecord.media/stolen-binance-crypto-recovered-doj-facestealer-disrupted": "2026-11-12T22:29:43Z",
@@ -971,6 +975,7 @@
   "news:https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/": "2026-11-14T15:59:57Z",
   "news:https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": "2026-12-17T22:55:30Z",
   "news:https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": "2026-12-23T10:36:10Z",
+  "news:https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": "2027-01-01T02:56:54Z",
   "news:https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed/": "2026-11-09T23:57:27Z",
   "news:https://www.bleepingcomputer.com/news/security/veeam-software-appliance-vms-fail-to-boot-on-amd-epyc-hosts/": "2026-11-06T15:31:49Z",
   "news:https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/": "2026-11-21T22:29:36Z",
@@ -994,6 +999,7 @@
   "news:https://www.bleepingcomputer.com/news/security/your-endpoint-management-platform-could-be-your-biggest-security-risk/": "2026-11-12T15:43:43Z",
   "news:https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/": "2026-11-28T21:49:08Z",
   "news:https://www.bleepingcomputer.com/news/security/your-mobile-carrier-stores-your-call-logs-for-years/": "2026-11-02T15:42:14Z",
+  "news:https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": "2027-01-01T02:56:49Z",
   "news:https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/": "2026-11-04T21:35:27Z",
   "news:https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/": "2026-12-14T06:34:57Z",
   "news:https://www.darkreading.com/application-security/ai-reverse-engineering-apps": "2026-11-10T13:56:23Z",
@@ -1093,6 +1099,7 @@
   "news:https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide": "2026-11-27T05:51:43Z",
   "news:https://www.darkreading.com/cybersecurity-operations/germany-crime-service-investment-fraud": "2026-11-03T23:06:02Z",
   "news:https://www.darkreading.com/cybersecurity-operations/getting-past-post-quantum-cryptography-discovery": "2026-11-13T03:37:51Z",
+  "news:https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026": "2027-01-01T02:56:40Z",
   "news:https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks": "2026-12-24T16:53:38Z",
   "news:https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans": "2026-12-20T18:56:54Z",
   "news:https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data": "2026-11-25T23:23:21Z",
@@ -1106,6 +1113,7 @@
   "news:https://www.darkreading.com/cybersecurity-operations/nist-solo-shouldnt-mean-less-secure": "2026-11-09T16:26:39Z",
   "news:https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac": "2026-12-30T21:29:41Z",
   "news:https://www.darkreading.com/cybersecurity-operations/pwc-ciso-ai-robots-security": "2026-11-09T17:27:25Z",
+  "news:https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security": "2027-01-01T02:56:45Z",
   "news:https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games": "2026-12-13T02:25:42Z",
   "news:https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks": "2026-12-21T17:00:02Z",
   "news:https://www.darkreading.com/cybersecurity-operations/security-words-matter": "2026-11-22T02:29:39Z",
