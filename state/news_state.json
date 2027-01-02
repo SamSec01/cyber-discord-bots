@@ -1,13 +1,12 @@
 {
  "meta": {
   "last_errors": [],
-  "last_run": "2027-01-01T23:54:33Z"
+  "last_run": "2027-01-02T03:47:26Z"
  },
  "seen": {
   "news:https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/": "2026-11-19T00:33:58Z",
   "news:https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/": "2026-11-22T10:04:36Z",
   "news:https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/": "2026-11-10T22:02:08Z",
-  "news:https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/": "2026-11-03T03:35:19Z",
   "news:https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/": "2026-11-05T04:43:55Z",
   "news:https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/": "2026-11-11T18:37:37Z",
   "news:https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": "2026-12-17T07:26:12Z",
@@ -489,6 +488,7 @@
   "news:https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html": "2027-01-01T18:23:39Z",
   "news:https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": "2027-01-01T10:29:01Z",
   "news:https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": "2027-01-01T10:29:06Z",
+  "news:https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": "2027-01-02T03:47:24Z",
   "news:https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html": "2027-01-01T18:23:41Z",
   "news:https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": "2027-01-01T10:28:59Z",
   "news:https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": "2027-01-01T10:29:04Z",
@@ -601,7 +601,6 @@
   "news:https://therecord.media/tsmc-confirms-employee-data-breach-cloud-provider": "2026-11-13T15:32:14Z",
   "news:https://therecord.media/uk-department-work-pensions-cyber-incident": "2026-11-28T05:06:01Z",
   "news:https://therecord.media/uk-national-cyber-force-headquarters-opens": "2026-11-17T10:52:35Z",
-  "news:https://therecord.media/uk-ncsc-predicts-rise-cyberattacks-coming-months": "2026-11-03T00:40:41Z",
   "news:https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development": "2026-12-23T10:36:12Z",
   "news:https://therecord.media/ukraine-arrests-scam-call-centers-germany": "2026-11-09T16:26:37Z",
   "news:https://therecord.media/ukraine-fires-senior-security-officials-amid-scam-center-corruption-investigation": "2026-11-05T11:22:08Z",
@@ -1186,12 +1185,10 @@
   "news:https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet": "2026-12-11T03:39:48Z",
   "news:https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data": "2026-12-16T09:54:24Z",
   "news:https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php": "2026-12-20T18:56:54Z",
-  "news:https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years": "2026-11-03T00:40:43Z",
   "news:https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography": "2026-12-04T08:12:35Z",
   "news:https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences": "2026-11-11T11:42:06Z",
   "news:https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research": "2026-12-03T12:44:12Z",
   "news:https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration": "2026-12-31T01:50:20Z",
-  "news:https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion": "2026-11-03T00:40:46Z",
   "news:https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/": "2026-11-25T04:22:47Z",
   "news:https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/": "2026-12-17T14:30:17Z",
   "news:https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": "2026-12-23T03:27:08Z",
